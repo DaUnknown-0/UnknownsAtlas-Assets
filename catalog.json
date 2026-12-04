@@ -1,5 +1,5 @@
 {
- "tag": "v19",
+ "tag": "v20",
  "files": [
   {
    "name": "amberhive_consoles_0.atx",
@@ -1808,6 +1808,12 @@
    "sha256": "f2cd1bcb9ae61ca5632b3a824628a6c3578572460329027c88a694122ea5c88d"
   },
   {
+   "name": "task_hive_panel.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_panel.png",
+   "size": 344421,
+   "sha256": "e1056e444ffe61d100e7b8f9fdc3b8cf48905a672a1c0f39fcfd3a92e38acebe"
+  },
+  {
    "name": "task_icon_dino.png",
    "res": "UnknownsAtlas.Resources.task_icon_dino.png",
    "size": 8838,
@@ -2778,6 +2784,72 @@
    "res": "UnknownsAtlas.Resources.task_turn_hint.png",
    "size": 6732,
    "sha256": "6ea1f8764b3ed8866f01053169e20851cf5f2c87c4fae0ec873155bbd75e3e3f"
+  },
+  {
+   "name": "task_ui_bar.png",
+   "res": "UnknownsAtlas.Resources.task_ui_bar.png",
+   "size": 1188,
+   "sha256": "b284cd38ad9ea2fb16b02de26ab449fe7b4fdbc8cb34813389298dfcd7fc7f26"
+  },
+  {
+   "name": "task_ui_bar_fill.png",
+   "res": "UnknownsAtlas.Resources.task_ui_bar_fill.png",
+   "size": 142,
+   "sha256": "385f10ff0e1d43182bd5a6f430fcf7180f3636229e01c128f06e3a61c6f84b65"
+  },
+  {
+   "name": "task_ui_dot_off.png",
+   "res": "UnknownsAtlas.Resources.task_ui_dot_off.png",
+   "size": 990,
+   "sha256": "8d794c5b64957b85a4b8a23509629e23f0402d1b1d4460a46ea5d18547c09926"
+  },
+  {
+   "name": "task_ui_dot_on.png",
+   "res": "UnknownsAtlas.Resources.task_ui_dot_on.png",
+   "size": 2253,
+   "sha256": "e443f079751c3d03bb82843ab0f0f28c0bc59234f847e5f69916309b8c85a8f9"
+  },
+  {
+   "name": "task_ui_plaque.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque.png",
+   "size": 17528,
+   "sha256": "30e4c7e548d9389000d1e665cbe74abcc0367d637b30cd492710ea2658fc8100"
+  },
+  {
+   "name": "task_ui_plaque_hive.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque_hive.png",
+   "size": 22010,
+   "sha256": "d497616c292ad486d45d0334ff9576380599d6ffcf963aef70aa7dee796e0379"
+  },
+  {
+   "name": "task_ui_plaque_museum.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque_museum.png",
+   "size": 18107,
+   "sha256": "9ecc4577dbd0beab474b34a76cccda2dfcd3723bcbef5874e4d87951d6f35ae6"
+  },
+  {
+   "name": "task_ui_plaque_park.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque_park.png",
+   "size": 22214,
+   "sha256": "65eda1153b5129b04f0287333d84c8bef00f9c7e3814be39ef9c74adfb786d36"
+  },
+  {
+   "name": "task_ui_plaque_train.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque_train.png",
+   "size": 20965,
+   "sha256": "b090a64accead759c3b1757b109270cb370aaa6c8340a5588a8ef006316a15cc"
+  },
+  {
+   "name": "task_ui_plaque_wald.png",
+   "res": "UnknownsAtlas.Resources.task_ui_plaque_wald.png",
+   "size": 21517,
+   "sha256": "aa070fe8e4810121e1c80b8b5a2d9d838b3716bdd28fc65fe9a233a2d50d7c1e"
+  },
+  {
+   "name": "task_ui_stamp.png",
+   "res": "UnknownsAtlas.Resources.task_ui_stamp.png",
+   "size": 67644,
+   "sha256": "fa8fac92e35c1f073806103700461e5bf1b16e69c7df1f0dc9dba742f8957168"
   },
   {
    "name": "task_valve.png",
