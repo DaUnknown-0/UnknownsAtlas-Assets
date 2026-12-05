@@ -1,5 +1,5 @@
 {
- "tag": "v20",
+ "tag": "v21",
  "files": [
   {
    "name": "amberhive_consoles_0.atx",
@@ -200,6 +200,12 @@
    "sha256": "69de3f97169987880bed43fee24829a5c61e7bbf5f50615b28abca9df901ba17"
   },
   {
+   "name": "museum_consoles_1.atx",
+   "res": "UnknownsAtlas.Resources.museum_consoles_1.atx",
+   "size": 39822,
+   "sha256": "7da32b2966500dc8aabb3dfd38f260166df4c93fb1286db8ed023800825c5997"
+  },
+  {
    "name": "museum_floor_0.atx",
    "res": "UnknownsAtlas.Resources.museum_floor_0.atx",
    "size": 114350,
@@ -330,6 +336,12 @@
    "res": "UnknownsAtlas.Resources.park_consoles_0.atx",
    "size": 430627,
    "sha256": "b697f1465bfc25f48c2c5ba54c581aa6893c9e530e72984f9c75437fe84d7a25"
+  },
+  {
+   "name": "park_consoles_1.atx",
+   "res": "UnknownsAtlas.Resources.park_consoles_1.atx",
+   "size": 54223,
+   "sha256": "518f242e979adb18c0b03f92d75eb18d3f3323cc4ef031218eef2d874fe0da89"
   },
   {
    "name": "park_floor_0.atx",
@@ -1532,6 +1544,48 @@
    "sha256": "74afc9f858dc9ee1650e73063eab0fd1e08b3d7690fc08f9a733cc86b3fc2f0e"
   },
   {
+   "name": "task_fx_dust.png",
+   "res": "UnknownsAtlas.Resources.task_fx_dust.png",
+   "size": 12254,
+   "sha256": "aab85766b73119dface0fe04fa7702f765fd7dcfec032ab9fc8095187de29be9"
+  },
+  {
+   "name": "task_fx_flame.png",
+   "res": "UnknownsAtlas.Resources.task_fx_flame.png",
+   "size": 12158,
+   "sha256": "6b7202f0096d993ce9b6f5fa0bc2fa6be2c1cf5f59ee68f30a1dc2b1802e3b05"
+  },
+  {
+   "name": "task_fx_leaf.png",
+   "res": "UnknownsAtlas.Resources.task_fx_leaf.png",
+   "size": 4553,
+   "sha256": "54d2cbdd3fb687fc550fed8ebc9174cdf84581454aec1e11b1b04b9179dc2bde"
+  },
+  {
+   "name": "task_fx_paper.png",
+   "res": "UnknownsAtlas.Resources.task_fx_paper.png",
+   "size": 3965,
+   "sha256": "a514801afced8aa1f738d80f83890b2779b9d3d52e5cfaa78ac6be3485166db0"
+  },
+  {
+   "name": "task_fx_rubble.png",
+   "res": "UnknownsAtlas.Resources.task_fx_rubble.png",
+   "size": 3879,
+   "sha256": "df2d985e8e1aa910bfe8b5338f938f89667d8d64a059f49be04b6605ff729238"
+  },
+  {
+   "name": "task_fx_signal.png",
+   "res": "UnknownsAtlas.Resources.task_fx_signal.png",
+   "size": 7198,
+   "sha256": "75d158985b1bc58a4991a134b3e9e770059558fecd0e464c91177bfaf6112928"
+  },
+  {
+   "name": "task_fx_snow.png",
+   "res": "UnknownsAtlas.Resources.task_fx_snow.png",
+   "size": 4102,
+   "sha256": "34b847327030f57e2ddb48eec445afba196ecf3100b23d1949fd7e7a0a20d69e"
+  },
+  {
    "name": "task_gallery.png",
    "res": "UnknownsAtlas.Resources.task_gallery.png",
    "size": 121296,
@@ -1784,6 +1838,24 @@
    "sha256": "cc9501e0dc49947473efca51605f70f8cb8508558ec8c9fed92852c19996ee33"
   },
   {
+   "name": "task_hive_combwall.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_combwall.png",
+   "size": 304466,
+   "sha256": "f758544c6ff567aa09de3299d67f8d4a6d837d92bf746d9f37bfbc1362893eba"
+  },
+  {
+   "name": "task_hive_dancer.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_dancer.png",
+   "size": 19861,
+   "sha256": "7ab168b4cfa9abac9cedc27713b83735e97976231770fd55c535120ac1d38c5e"
+  },
+  {
+   "name": "task_hive_filter.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_filter.png",
+   "size": 225612,
+   "sha256": "e2df7146db6cd9cebf83eb72982b6a0266c580d9853cd6e70878ff79c350b16b"
+  },
+  {
    "name": "task_hive_flood_0.png",
    "res": "UnknownsAtlas.Maps.amberhive.task_hive_flood_0.png",
    "size": 36701,
@@ -1808,10 +1880,52 @@
    "sha256": "f2cd1bcb9ae61ca5632b3a824628a6c3578572460329027c88a694122ea5c88d"
   },
   {
+   "name": "task_hive_foragemap.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_foragemap.png",
+   "size": 265303,
+   "sha256": "aabd75808e250c23112f633ef3f7badaec1caa25bfc413323d1c298f69efd6d5"
+  },
+  {
+   "name": "task_hive_hall.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_hall.png",
+   "size": 143073,
+   "sha256": "06807070b9640ef92ffb7affabeb441de4e9302e7b19d7e69f427c0119738472"
+  },
+  {
+   "name": "task_hive_meadow.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_meadow.png",
+   "size": 819716,
+   "sha256": "83c7ecc1df48582ad19f27413f9df91d696c24b1684cfeb1c4786bdee2e5c4bd"
+  },
+  {
    "name": "task_hive_panel.png",
    "res": "UnknownsAtlas.Maps.amberhive.task_hive_panel.png",
    "size": 344421,
    "sha256": "e1056e444ffe61d100e7b8f9fdc3b8cf48905a672a1c0f39fcfd3a92e38acebe"
+  },
+  {
+   "name": "task_hive_pressscrew.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_pressscrew.png",
+   "size": 123135,
+   "sha256": "025a9f288bbf5a5c27db16463346c2e17e08b55a9607577c1921afe6f63fb9af"
+  },
+  {
+   "name": "task_hive_spinner.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_spinner.png",
+   "size": 175975,
+   "sha256": "12269b112f46acd06cd5c35652e1813a033330cd0b711afa7e9e3efca401d6d7"
+  },
+  {
+   "name": "task_hive_sun.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_sun.png",
+   "size": 17614,
+   "sha256": "76076b41dd10635150ca3a95bb0c98c9f31b1abb0229d12335bf4ad9606b1cc1"
+  },
+  {
+   "name": "task_hive_wasp.png",
+   "res": "UnknownsAtlas.Maps.amberhive.task_hive_wasp.png",
+   "size": 11541,
+   "sha256": "90bd3a9be71a49e2ea54c20e48ee1c6748f2024d8f3df47ddce97cd303e1d0b9"
   },
   {
    "name": "task_icon_dino.png",
@@ -1890,6 +2004,114 @@
    "res": "UnknownsAtlas.Resources.task_light_source.png",
    "size": 5657,
    "sha256": "440327d11448d923926afe4bc8c5b88891f882b178b386989a661f50e0f072a6"
+  },
+  {
+   "name": "task_map_bin.png",
+   "res": "UnknownsAtlas.Resources.task_map_bin.png",
+   "size": 5193,
+   "sha256": "5fa6d2ebdc9573956b3253c9aa59b8d7c8a3331ccf175ba050f9de7642ddd41b"
+  },
+  {
+   "name": "task_map_card.png",
+   "res": "UnknownsAtlas.Resources.task_map_card.png",
+   "size": 4766,
+   "sha256": "519c6c9d29f5242eecf8884065cbcd5775f399c745bfb7b80c1faf74eaf39a35"
+  },
+  {
+   "name": "task_map_clean.png",
+   "res": "UnknownsAtlas.Resources.task_map_clean.png",
+   "size": 6069,
+   "sha256": "8e4b9119eafdb5bfc00ab7ae28a6f82e0345b857061943fccf9e16382b70b36f"
+  },
+  {
+   "name": "task_map_data.png",
+   "res": "UnknownsAtlas.Resources.task_map_data.png",
+   "size": 5321,
+   "sha256": "f9a6d0da72401b3e46570bb5b6db6045a14c246c587938a19bf774b8869e1267"
+  },
+  {
+   "name": "task_map_dial.png",
+   "res": "UnknownsAtlas.Resources.task_map_dial.png",
+   "size": 5860,
+   "sha256": "01975dc2ada756ad552e15b0aea99396b41890d8bf335bceae96bff9243d4b84"
+  },
+  {
+   "name": "task_map_fuel.png",
+   "res": "UnknownsAtlas.Resources.task_map_fuel.png",
+   "size": 5722,
+   "sha256": "981dbde24ecff8daa15abb96a10d0e1ba6cb46e0b81de707d9c42c4535892cef"
+  },
+  {
+   "name": "task_map_gear.png",
+   "res": "UnknownsAtlas.Resources.task_map_gear.png",
+   "size": 6018,
+   "sha256": "39466744addf21b76176264034f3176f31332e650c6f22850555842e804b89fc"
+  },
+  {
+   "name": "task_map_lamp.png",
+   "res": "UnknownsAtlas.Resources.task_map_lamp.png",
+   "size": 6098,
+   "sha256": "9fc6b8f88c63099b93f4df6fd400d3e2eeac3453f6bac3d9ea193d7769cdbb06"
+  },
+  {
+   "name": "task_map_other.png",
+   "res": "UnknownsAtlas.Resources.task_map_other.png",
+   "size": 4910,
+   "sha256": "7e33619c331bfe9b9180b6d9ae2cff4205ab578587972e119894e94f25e11db0"
+  },
+  {
+   "name": "task_map_power.png",
+   "res": "UnknownsAtlas.Resources.task_map_power.png",
+   "size": 5477,
+   "sha256": "e48f4639dc20db5af56604d313f8518ee67b6eb4167cc1a5733e68aa5e8f5672"
+  },
+  {
+   "name": "task_map_route.png",
+   "res": "UnknownsAtlas.Resources.task_map_route.png",
+   "size": 5456,
+   "sha256": "e43aa3fa1996358e50da4bcc2dd7d7c50026e27fa0ebe005ddfab3a1b07eecf5"
+  },
+  {
+   "name": "task_map_sample.png",
+   "res": "UnknownsAtlas.Resources.task_map_sample.png",
+   "size": 5351,
+   "sha256": "d68a374f70c76dfb3c5de821982726aa9324aeb28f50f38982e400a7069674bc"
+  },
+  {
+   "name": "task_map_scan.png",
+   "res": "UnknownsAtlas.Resources.task_map_scan.png",
+   "size": 5306,
+   "sha256": "77c2d1dc8af22504108f80c1c4370db4a236c5f6e210eac800a54daa8f11e654"
+  },
+  {
+   "name": "task_map_start.png",
+   "res": "UnknownsAtlas.Resources.task_map_start.png",
+   "size": 6042,
+   "sha256": "3a592096e6bcd6e48dd9bcfb7e524be3804edf3014a5aff8ecaf00f4d4ef8dbb"
+  },
+  {
+   "name": "task_map_steer.png",
+   "res": "UnknownsAtlas.Resources.task_map_steer.png",
+   "size": 6638,
+   "sha256": "c2366cde9cc411f32d132c49444af1856641213e8f7ddf5fb782d0d656b89dc9"
+  },
+  {
+   "name": "task_map_target.png",
+   "res": "UnknownsAtlas.Resources.task_map_target.png",
+   "size": 6547,
+   "sha256": "83d22634e9d0681ea7888c2cdc86c7b9d4159ccab49a733a26676ebca5e1adac"
+  },
+  {
+   "name": "task_map_valve.png",
+   "res": "UnknownsAtlas.Resources.task_map_valve.png",
+   "size": 5750,
+   "sha256": "5447df92efd759a230c17f02486ce0262bdfdb152113f29a4c1836445d677810"
+  },
+  {
+   "name": "task_map_wires.png",
+   "res": "UnknownsAtlas.Resources.task_map_wires.png",
+   "size": 4926,
+   "sha256": "adc0bf359fdcd5682292024395731850976fc93ef6c8e76253cb76581cb9fe30"
   },
   {
    "name": "task_marker.png",
@@ -2504,6 +2726,24 @@
    "sha256": "5ff173ff9ec35a86f7a47ba9b67506b360257db5447266f7e1978ab4ed64aa6b"
   },
   {
+   "name": "task_state_busy.png",
+   "res": "UnknownsAtlas.Resources.task_state_busy.png",
+   "size": 4707,
+   "sha256": "a7afcaebafa26b34d33f652a95ad7de699fc8edb1f5998ab75388fde7f083ee3"
+  },
+  {
+   "name": "task_state_done.png",
+   "res": "UnknownsAtlas.Resources.task_state_done.png",
+   "size": 5697,
+   "sha256": "61a26c9ac211afe39b928533707be7d3d582daeb5e7d26a2de99063e98da53df"
+  },
+  {
+   "name": "task_state_spark.png",
+   "res": "UnknownsAtlas.Resources.task_state_spark.png",
+   "size": 7495,
+   "sha256": "c8aaff2b4b02a6285cda4e54bf1539075530978698e7ea71d78a838a4695e236"
+  },
+  {
    "name": "task_static.png",
    "res": "UnknownsAtlas.Resources.task_static.png",
    "size": 150003,
@@ -2642,6 +2882,12 @@
    "sha256": "33b194ff260341fcac1c5d73b62625f0623072ed243ec9bf1565dc12fe83c658"
   },
   {
+   "name": "task_train_crossarm.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_crossarm.png",
+   "size": 14554,
+   "sha256": "0df2fa27491d90dd5a5440db4f21037b3a5fb56d70257ea76d5dcc8db0939efa"
+  },
+  {
    "name": "task_train_gauge.png",
    "res": "UnknownsAtlas.Maps.train.task_train_gauge.png",
    "size": 28241,
@@ -2666,10 +2912,70 @@
    "sha256": "902cfd705c2601917bc51bed55b8f44c5c7f194a8c3aa862ad2a2264f01718a4"
   },
   {
+   "name": "task_train_headlamp_view.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_headlamp_view.png",
+   "size": 252195,
+   "sha256": "45b9346ddc40df0d9012b446b4729e6a1e286d70275bae955f2827024a735ae2"
+  },
+  {
+   "name": "task_train_hood.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_hood.png",
+   "size": 149924,
+   "sha256": "03f3d5feeef0b7b7a5674be68d5b71efd1ef54089129499ccd13d68104f23650"
+  },
+  {
+   "name": "task_train_icon_city.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_icon_city.png",
+   "size": 14732,
+   "sha256": "7cf293d62c152fdeb7397ccf9f2ac30daac8e521e0f72496b1ce55e12ca14da2"
+  },
+  {
+   "name": "task_train_icon_harbor.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_icon_harbor.png",
+   "size": 17721,
+   "sha256": "290e6bb1cd43f9645f19e109a573ecc3e94d736d8e8bd29b25e0f346647848cf"
+  },
+  {
+   "name": "task_train_icon_lake.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_icon_lake.png",
+   "size": 17648,
+   "sha256": "e82dfe0fa18176e8f686a84e84e0492cc23882b6b9993990958c2e316e633ceb"
+  },
+  {
+   "name": "task_train_icon_mine.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_icon_mine.png",
+   "size": 17829,
+   "sha256": "54130bd5774445aa7b9ebb802b397779e49188517affba8da5c85cf80010f592"
+  },
+  {
+   "name": "task_train_icon_mountain.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_icon_mountain.png",
+   "size": 20962,
+   "sha256": "d59a7de1f1943aba9f30a895523043f0c38c83c817fbc295db2140717987ffb9"
+  },
+  {
    "name": "task_train_panel.png",
    "res": "UnknownsAtlas.Maps.train.task_train_panel.png",
    "size": 163527,
    "sha256": "0c8bb95340ef9a275139f87117839944755755c9c2b8477f8db01ac2b215227e"
+  },
+  {
+   "name": "task_train_railmap.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_railmap.png",
+   "size": 251602,
+   "sha256": "b1b3800aaa69ea3614c1b368775de5a8c5603553f5d0fb23618081d0ea9d8d68"
+  },
+  {
+   "name": "task_train_telegram.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_telegram.png",
+   "size": 28972,
+   "sha256": "0cbaee2e69c03bd02cdd0bcdbae6831be42e5aedd41573482e419a100587b380"
+  },
+  {
+   "name": "task_train_trackbg.png",
+   "res": "UnknownsAtlas.Maps.train.task_train_trackbg.png",
+   "size": 236929,
+   "sha256": "eb04889a862a73474bdc808fdba7d582ab3901caabd903d726f21ccc9029d410"
   },
   {
    "name": "task_train_wheel.png",
@@ -3146,6 +3452,12 @@
    "sha256": "6692bbf2ca3d930ac61b92709334cc4b409c2ed0fc92fc76c216cde07917cee8"
   },
   {
+   "name": "train_consoles_2.png",
+   "res": "UnknownsAtlas.Maps.train.train_consoles_2.png",
+   "size": 80654,
+   "sha256": "4d4e71793b73c378536825426342ba81681f440e8f2b2da74ac2766a03835208"
+  },
+  {
    "name": "train_floor_0.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_0.png",
    "size": 939560,
@@ -3252,6 +3564,12 @@
    "res": "UnknownsAtlas.Resources.wald_consoles_0.atx",
    "size": 487048,
    "sha256": "37ce4ade9bf0772d6fa89508df29e8f3d8f31625ef6e7645d43374696a8cdfde"
+  },
+  {
+   "name": "wald_consoles_1.atx",
+   "res": "UnknownsAtlas.Resources.wald_consoles_1.atx",
+   "size": 33937,
+   "sha256": "66b5d119542bb6e0d0da808ced7b13f1bac7bb0a643cfa762de8ae66e22e7e05"
   },
   {
    "name": "wald_floor_0.atx",
