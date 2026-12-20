@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "note": "Kartenpruefung 20.12.2026, MU-1: Staffelei mit dem Stifterportraet in der Galerie bekommt eine Glas-Sperre an den Beinen (-8,50..-7,54 / 7,00..7,40).",
+ "add": {
+  "glass": [
+   [
+    [
+     -7.54,
+     7.0
+    ],
+    [
+     -7.54,
+     7.4
+    ],
+    [
+     -8.5,
+     7.4
+    ],
+    [
+     -8.5,
+     7.0
+    ]
+   ]
+  ]
+ }
+}

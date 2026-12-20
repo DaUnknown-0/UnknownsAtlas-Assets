@@ -1,0 +1,78 @@
+{
+ "format": 1,
+ "note": "Kartenpruefung 20.12.2026. PA-1: Thekenplatte und Preisregal der Schiessbude gesperrt (14,2 bis Rueckwand, Wand zu Wand); die drei Weapons-Konsolen von der Rueckwand an die Thekenenden (Weapon West, DivertPower Ost) und an die Westwand (UploadData). PA-2: Bild des Ueberwachungsschranks 0,6 m nach Norden (pivotY), der Konsolenpunkt liegt an der Fusskante, die Fussflaeche beginnt am Sockel. PA-3: Kabelkonsole der Geisterbahn rund 0,9 m nach Norden an die Ostwand (-13,30 / -6,95), oberhalb der zweiten Tunnelwand, Fussflaeche nur um den Hocker.",
+ "add": {
+  "glass": [
+   [
+    [
+     -10.1,
+     14.2
+    ],
+    [
+     -10.1,
+     15.75
+    ],
+    [
+     -19.9,
+     15.75
+    ],
+    [
+     -19.9,
+     14.2
+    ]
+   ]
+  ],
+  "consoles": {
+   "Weapons/WeaponConsole/0": [
+    -19.4,
+    13.5
+   ],
+   "Weapons/DivertPowerConsole/1": [
+    -10.6,
+    13.5
+   ],
+   "Weapons/UploadDataConsole/1": [
+    -19.45,
+    11.6
+   ],
+   "Nav/FixWiringConsole/3": [
+    -13.3,
+    -6.95
+   ]
+  },
+  "consoleFootprints": {
+   "Nav/FixWiringConsole/3": [
+    -0.2,
+    -0.26,
+    0.27,
+    0.08
+   ]
+  },
+  "consoleSprites": [
+   {
+    "key": "SurveillanceConsole",
+    "atlas": 0,
+    "x": 338,
+    "y": 1671,
+    "w": 288,
+    "h": 377,
+    "pivotX": 0.4271,
+    "pivotY": 0.1274
+   }
+  ]
+ },
+ "remove": {
+  "consoleSprites": [
+   {
+    "key": "SurveillanceConsole",
+    "atlas": 0,
+    "x": 338,
+    "y": 1671,
+    "w": 288,
+    "h": 377,
+    "pivotX": 0.4271,
+    "pivotY": 0.382
+   }
+  ]
+ }
+}

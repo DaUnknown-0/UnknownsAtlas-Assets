@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "note": "Kartenpruefung 20.12.2026, PX-1: Ascheeimer im Speisewagen bekommt eine Fussflaeche (-8,92..-8,48 / 4,12..4,45), wie im Christmas Eve Express.",
+ "add": {
+  "consoleFootprints": {
+   "Cafeteria/GarbageConsole/2": [
+    -0.22,
+    0.02,
+    0.22,
+    0.35
+   ]
+  }
+ }
+}
