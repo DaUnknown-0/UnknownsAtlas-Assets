@@ -1,5 +1,5 @@
 {
- "tag": "v25",
+ "tag": "v26",
  "files": [
   {
    "name": "amberhive_consoles_0.atx",
@@ -968,64 +968,166 @@
    "sha256": "6a97076b38656a15c0446077cdaa5c8e85994637aa0705b06d77938e1331cc97"
   },
   {
-   "name": "task_eject_beam.png",
-   "res": "UnknownsAtlas.Resources.task_eject_beam.png",
-   "size": 13699,
-   "sha256": "393962f98fd362f5e56626fb0a98278799134ae5a5192652b30b261502f59512"
+   "name": "task_eject_absperrung.png",
+   "res": "UnknownsAtlas.Resources.task_eject_absperrung.png",
+   "size": 15457,
+   "sha256": "e0c5ee376ce118a34707a447c333241cb4629130ef2e99806c72ef3d55af56c0"
+  },
+  {
+   "name": "task_eject_brett.png",
+   "res": "UnknownsAtlas.Resources.task_eject_brett.png",
+   "size": 3296,
+   "sha256": "78f8077697ca4c987e04df38b0bf3847a463059c97fbb6e15980aeb33e69590b"
+  },
+  {
+   "name": "task_eject_brocken.png",
+   "res": "UnknownsAtlas.Resources.task_eject_brocken.png",
+   "size": 2123,
+   "sha256": "d17bcace2a2eabc31d40d291271f68f00f80472d1683b7b412a668d3e49c3d71"
   },
   {
    "name": "task_eject_bushes.png",
    "res": "UnknownsAtlas.Resources.task_eject_bushes.png",
-   "size": 288206,
-   "sha256": "b5c2dbedda19240a695edb09106f85ce05de38cf512f2e5c7a9eb794f91b6332"
+   "size": 245622,
+   "sha256": "54614ee431e144af738ad1b359d3c3e672377bd242602a75fefef57f681695f8"
   },
   {
    "name": "task_eject_camp_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_camp_bg.jpg",
-   "size": 421476,
-   "sha256": "c5724dcabef20b7ff0cb0e809ee7987e2ab038e8eba9d44bb46503a1083e405e"
+   "size": 388650,
+   "sha256": "e7003bb44f8dcbc3f56aec9d3aae7b27926e65d819b153c5f16c10f848c3e40b"
   },
   {
    "name": "task_eject_canoe.png",
    "res": "UnknownsAtlas.Resources.task_eject_canoe.png",
-   "size": 13243,
-   "sha256": "ee0d9ee1b79bcedee60e6c66d6f2a69556009b82d9142ee96088192152779e91"
+   "size": 18947,
+   "sha256": "68cea035d1bc44ad9e228d3d0b877dcec7d3e94965bd57b9d918d3d62ace5bf2"
   },
   {
-   "name": "task_eject_case.png",
-   "res": "UnknownsAtlas.Resources.task_eject_case.png",
-   "size": 56217,
-   "sha256": "355799a1e82fec2bb35645903f4f648c79b13a9cec44be1ac72610d92b219e09"
+   "name": "task_eject_canoe_back.png",
+   "res": "UnknownsAtlas.Resources.task_eject_canoe_back.png",
+   "size": 14752,
+   "sha256": "9356f6fdf8b7b3122d72b2206da9842f5649faf4848311f9c483b945881d5bb5"
   },
   {
-   "name": "task_eject_cone.png",
-   "res": "UnknownsAtlas.Resources.task_eject_cone.png",
-   "size": 12231,
-   "sha256": "0062e7711528bb43b3364f9c73b195c8b1cac29a688f89bff95c33dffdf61e7a"
+   "name": "task_eject_cloud.png",
+   "res": "UnknownsAtlas.Resources.task_eject_cloud.png",
+   "size": 9433,
+   "sha256": "da584b12c56cc88273b6e0fe01cf21bc9770add353465ea76d5fd664380b75f3"
   },
   {
    "name": "task_eject_deer_body.png",
    "res": "UnknownsAtlas.Resources.task_eject_deer_body.png",
-   "size": 32967,
-   "sha256": "80155a88b400aee95db28891b698198b3098837f2ce4b66a2d9ebbf17c136e1a"
+   "size": 13105,
+   "sha256": "61560901f54394e924fbb20f5e32e0f449d7d46773b680d584f95d1b17442071"
   },
   {
-   "name": "task_eject_deer_head.png",
-   "res": "UnknownsAtlas.Resources.task_eject_deer_head.png",
-   "size": 22379,
-   "sha256": "1b162a6a0979dd671a84f3fa873c08b022a8b994bcad47d7276ef3b9564dda53"
+   "name": "task_eject_deer_duck.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_duck.png",
+   "size": 17033,
+   "sha256": "6587fb670a7b62b3eb9c4400b4188597b207ed09978b7e201d3979eea949493f"
+  },
+  {
+   "name": "task_eject_deer_head0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head0.png",
+   "size": 7098,
+   "sha256": "c81b2314d3e575b38358475e3d8e4e449e8f6a40adfbd53e71018ad6ee39ed1c"
+  },
+  {
+   "name": "task_eject_deer_head1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head1.png",
+   "size": 6966,
+   "sha256": "0076ab476227502d1bb3e4b2a49faebfd4612759797b9d36bf178ef30c02056d"
+  },
+  {
+   "name": "task_eject_deer_head2.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head2.png",
+   "size": 6889,
+   "sha256": "20682707d91fe2d61dc350dcee0ecd59341323d70566565df298ea2af74c212b"
+  },
+  {
+   "name": "task_eject_deer_head3.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head3.png",
+   "size": 6931,
+   "sha256": "4ef34069e69ab33db3a339f27c7618792782d21f3264fa8c7a5182afbb6bce4d"
+  },
+  {
+   "name": "task_eject_deer_head4.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head4.png",
+   "size": 7150,
+   "sha256": "38c5abc1ecd9e91a3ca97659a6276fa75e03048ba836d6f8dc6669ec6c68f8aa"
+  },
+  {
+   "name": "task_eject_deer_head5.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head5.png",
+   "size": 7322,
+   "sha256": "dbd407e5dfa8ae6e850be15ff0042b7cdd5e3277578a1cf1fcf612f7e084c872"
+  },
+  {
+   "name": "task_eject_deer_head6.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head6.png",
+   "size": 7246,
+   "sha256": "43f67546cdc5aac0ad921f9bd0cb68db209784c5db0e7ecda0c53972cf35e0e4"
+  },
+  {
+   "name": "task_eject_deer_head7.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head7.png",
+   "size": 7061,
+   "sha256": "13b27f09b4676c83698f14f57723ec50aab0195b0ffb38acb3ca979bdbf325dd"
+  },
+  {
+   "name": "task_eject_deer_head8.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_head8.png",
+   "size": 6757,
+   "sha256": "2e1f949014d89c1397937c8033ed70de0d75a0c8fe336fef3a4fc4c2fcdd65e6"
+  },
+  {
+   "name": "task_eject_deer_leap1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_leap1.png",
+   "size": 13594,
+   "sha256": "51db96445aed1e9edb3d5e7730b0f860ba2833a2a9d66dc5894cc6acd02caff2"
+  },
+  {
+   "name": "task_eject_deer_leap2.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_leap2.png",
+   "size": 12962,
+   "sha256": "e423ee32795114461fde08ddc7e2731a2c866d76a8ae46aacc3f70c7a94c5b98"
+  },
+  {
+   "name": "task_eject_deer_leap3.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_leap3.png",
+   "size": 12900,
+   "sha256": "03587a59901a8c8d6d30ffd715425f0595a826837eefde151eb017ba54e7ace9"
+  },
+  {
+   "name": "task_eject_deer_leap4.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_leap4.png",
+   "size": 12312,
+   "sha256": "c014b5086e255a73fb7b0c6824c733fc700714d2ef016b1cb775d421c7dd2df2"
+  },
+  {
+   "name": "task_eject_deer_leap5.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_leap5.png",
+   "size": 13430,
+   "sha256": "1fae29c057ff872bbb3a0c60f7c5af2fc01673b7a725ae17f856290092bcf804"
+  },
+  {
+   "name": "task_eject_deer_lid.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_lid.png",
+   "size": 1689,
+   "sha256": "e5349404cd713873a9887eadeb1732f64874ed7dab1d253b7c981025044ed178"
+  },
+  {
+   "name": "task_eject_deer_look.png",
+   "res": "UnknownsAtlas.Resources.task_eject_deer_look.png",
+   "size": 6827,
+   "sha256": "2f510ad820a27e9a6e5b12cbb393e0966399e52c06ac3a6d7a3e043109d9d191"
   },
   {
    "name": "task_eject_depot_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_depot_bg.jpg",
-   "size": 606082,
-   "sha256": "151905e8ba8fa5f4ada5370fa9f179257cac4b30a94d2304a85e0aacfa453677"
-  },
-  {
-   "name": "task_eject_door.png",
-   "res": "UnknownsAtlas.Resources.task_eject_door.png",
-   "size": 16121,
-   "sha256": "7ac3e427214f3f5df6ba173064000bbb7c8e792d6e4d0c4b5ee9b0c6d3a70a9a"
+   "size": 354763,
+   "sha256": "c0a20f60d35b9dba279c74af7d90e004c3596ead374cef4e132200d86e85887b"
   },
   {
    "name": "task_eject_droplet.png",
@@ -1036,62 +1138,68 @@
   {
    "name": "task_eject_eyes.png",
    "res": "UnknownsAtlas.Resources.task_eject_eyes.png",
-   "size": 16198,
-   "sha256": "363f81a7b9ce1e632a8313442e04fbef1a96f1b86a2c25ed8e339c24a914b146"
+   "size": 4865,
+   "sha256": "33342830ba2e494f8249b92772531fd1dd9e7f5ef903756fe33ee42f8ffb3dd3"
   },
   {
-   "name": "task_eject_ferns.png",
-   "res": "UnknownsAtlas.Resources.task_eject_ferns.png",
-   "size": 176323,
-   "sha256": "1d8c78565ef888e706cead3f0583ad13949268ab602c8be773b234ae15ee3e5a"
+   "name": "task_eject_fire0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_fire0.png",
+   "size": 5170,
+   "sha256": "e5a22fd4cb4e354b48b4c3afcabacd5d1d0c3b7ddb6dee3ead8858f9cb857afb"
   },
   {
-   "name": "task_eject_firefly.png",
-   "res": "UnknownsAtlas.Resources.task_eject_firefly.png",
-   "size": 5791,
-   "sha256": "d2d9386b662b33f85c326b5d2671753fedd4f3694d7bd216429c4af017cb97aa"
+   "name": "task_eject_fire1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_fire1.png",
+   "size": 4932,
+   "sha256": "95b43b87c79d7a9e91e8325b3a13b273270ff98f15d72b58e1812dcfe61d53eb"
+  },
+  {
+   "name": "task_eject_fire2.png",
+   "res": "UnknownsAtlas.Resources.task_eject_fire2.png",
+   "size": 4995,
+   "sha256": "840183fd661302556f325ce2b5ad781b03009c79a869853e31293f5c21fd988a"
   },
   {
    "name": "task_eject_fish.png",
    "res": "UnknownsAtlas.Resources.task_eject_fish.png",
-   "size": 5657,
-   "sha256": "45a9e0af4fe078062ac0c34671e82d573fe722a5a6b97371dc99d7da0833790b"
+   "size": 4567,
+   "sha256": "2abec672f3607641d396238ae1ad1d5037117c5677f1edfe577dabb5da30c19d"
   },
   {
-   "name": "task_eject_flame.png",
-   "res": "UnknownsAtlas.Resources.task_eject_flame.png",
-   "size": 11602,
-   "sha256": "085bc5e2abfd001f153bac257075553d6f4df4fc9e64da17c42d041ee0678289"
-  },
-  {
-   "name": "task_eject_flashlight.png",
-   "res": "UnknownsAtlas.Resources.task_eject_flashlight.png",
-   "size": 3134,
-   "sha256": "f2df020c9e2c50fb13c9819da6a7740898a56133486032d488d8f990e0f0931a"
-  },
-  {
-   "name": "task_eject_fog0.png",
-   "res": "UnknownsAtlas.Resources.task_eject_fog0.png",
-   "size": 43504,
-   "sha256": "3fa3592689e6fcd36419000c7f96293ec4399ae8d3fee606316a017a0db6f107"
-  },
-  {
-   "name": "task_eject_fog1.png",
-   "res": "UnknownsAtlas.Resources.task_eject_fog1.png",
-   "size": 54466,
-   "sha256": "cff77aa34303b3a5a752a7ca7850e9fb4948b22bcfc9f65a97ced09eee5fb966"
+   "name": "task_eject_forest_arm.png",
+   "res": "UnknownsAtlas.Resources.task_eject_forest_arm.png",
+   "size": 44143,
+   "sha256": "e7e52d90fbd7fd2fd86865cf8414eb976e587807ea5ae64480fb84e87636be3d"
   },
   {
    "name": "task_eject_forest_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_forest_bg.jpg",
-   "size": 139566,
-   "sha256": "d7517fb1dbef5194a66d9bcc5ad28132a9ed3df82e0e84786f196c102e8e1b07"
+   "size": 482033,
+   "sha256": "f7a56fe1981b8c9f4a429d01ddf214ac5d5519d04f532dc25f5d73b640fb1f7b"
   },
   {
-   "name": "task_eject_gallery_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_gallery_bg.jpg",
-   "size": 516629,
-   "sha256": "5cd909a83c4a76df210bf665f2ea33782a9dff0f7c355b02a54c446d1c8dbb93"
+   "name": "task_eject_forest_fern_l.png",
+   "res": "UnknownsAtlas.Resources.task_eject_forest_fern_l.png",
+   "size": 13657,
+   "sha256": "476a26832086a53781d41812782d83a16f1c1dc34023b09e323c21b5849c4566"
+  },
+  {
+   "name": "task_eject_forest_light.png",
+   "res": "UnknownsAtlas.Resources.task_eject_forest_light.png",
+   "size": 121604,
+   "sha256": "1e3c776f7f448e94bf5ab63f11909b85e739df029863af970276daf3df948431"
+  },
+  {
+   "name": "task_eject_galerie_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_galerie_bg.jpg",
+   "size": 324056,
+   "sha256": "9d8eb6adbf3d4bcd63d2348eee5dc2a43143ee3bef8ff4bd35ed377e3b84516f"
+  },
+  {
+   "name": "task_eject_gischt.png",
+   "res": "UnknownsAtlas.Resources.task_eject_gischt.png",
+   "size": 36254,
+   "sha256": "b147b31dc00ee7706c83f78ef2d43e98cbad6e9403256861c0f941ebbdd90419"
   },
   {
    "name": "task_eject_glow.png",
@@ -1100,22 +1208,28 @@
    "sha256": "2a10763e2e8f47ea638a76a6733e0d08d84f1630be5ce11399d201438809fef9"
   },
   {
-   "name": "task_eject_guard.png",
-   "res": "UnknownsAtlas.Resources.task_eject_guard.png",
-   "size": 18069,
-   "sha256": "1602ff04e1ddaec433e806391341182aa520a4eea0720e050ecefe8071ad71e6"
+   "name": "task_eject_glow_s.png",
+   "res": "UnknownsAtlas.Resources.task_eject_glow_s.png",
+   "size": 3920,
+   "sha256": "11e25a795c9a7d673280ebeb4614872a3ae81f1744f8b0fc91e67c2cf4ac6ebc"
   },
   {
-   "name": "task_eject_hall_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_hall_bg.jpg",
-   "size": 590878,
-   "sha256": "53ebc797fdfbc01765b3c3da635bc52038af67834445e3a6d4c9c955a22d37d6"
+   "name": "task_eject_grab_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_grab_bg.jpg",
+   "size": 364985,
+   "sha256": "c31538d90f57bc63e0ed39e4120d3714cb91d5b7a6970477e6f25e286d7d26ba"
   },
   {
-   "name": "task_eject_hall_fg.png",
-   "res": "UnknownsAtlas.Resources.task_eject_hall_fg.png",
-   "size": 15188,
-   "sha256": "aa76443f9697b1729c3827270b7396d2dbeb13095b8136e0256c077a0d986579"
+   "name": "task_eject_grab_saeule.png",
+   "res": "UnknownsAtlas.Resources.task_eject_grab_saeule.png",
+   "size": 53764,
+   "sha256": "054d409f9069aed6ca133cd5db1daba62518e9d9e9792e5043ad48e2aeb239c4"
+  },
+  {
+   "name": "task_eject_halle_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_halle_bg.jpg",
+   "size": 351521,
+   "sha256": "e6c6ae014c97884933ed2abd1ecce84e46d5e1b4954a9b453990f7258bf1dbee"
   },
   {
    "name": "task_eject_hive_bee.png",
@@ -1448,22 +1562,64 @@
    "sha256": "8a733228db01eea50d92d0b25cebd9cbdfc8b5ff40ca861834fa64f53a89f5a5"
   },
   {
+   "name": "task_eject_hochsitz.png",
+   "res": "UnknownsAtlas.Resources.task_eject_hochsitz.png",
+   "size": 55586,
+   "sha256": "b6091871faaea1f946f5f70c39c7f3f45f3b72c200e3c5d38a0f38a7e3da0e44"
+  },
+  {
+   "name": "task_eject_hochsitz_vorn.png",
+   "res": "UnknownsAtlas.Resources.task_eject_hochsitz_vorn.png",
+   "size": 28199,
+   "sha256": "6ea66e48ea1a0b389915d5d3cc6cf3e77897f7316d34b64cf5aa1fcecdded56a"
+  },
+  {
+   "name": "task_eject_kegel.png",
+   "res": "UnknownsAtlas.Resources.task_eject_kegel.png",
+   "size": 1961,
+   "sha256": "c5f69054422e0632c3b240c183e3b127df69591fd678e5208a03871c3a790662"
+  },
+  {
+   "name": "task_eject_kordel.png",
+   "res": "UnknownsAtlas.Resources.task_eject_kordel.png",
+   "size": 6063,
+   "sha256": "e10c29f7186328b3f2d5686c82ee9addf7f6e3e049fcbbaa19471c761d6dcd73"
+  },
+  {
+   "name": "task_eject_lampe.png",
+   "res": "UnknownsAtlas.Resources.task_eject_lampe.png",
+   "size": 3578,
+   "sha256": "05d1ad6422e12d49704f753fd876898946ce0aab3e11ce188f9ba815ee16d323"
+  },
+  {
    "name": "task_eject_lantern.png",
    "res": "UnknownsAtlas.Resources.task_eject_lantern.png",
-   "size": 6975,
-   "sha256": "c91360b5a3931d33b97e0d235549668ec2c7f1294e5f47815cc7566f8bebed04"
+   "size": 4789,
+   "sha256": "8064a643db4f4c2abddbc95ca62eadd43d38183ab57374cbd8f568b0ae665fbe"
+  },
+  {
+   "name": "task_eject_lantern_off.png",
+   "res": "UnknownsAtlas.Resources.task_eject_lantern_off.png",
+   "size": 5351,
+   "sha256": "a3d8544b427bd735c354683c56b94fdbe6216ea8aa007e5249de034cca2be4a2"
   },
   {
    "name": "task_eject_leaf.png",
    "res": "UnknownsAtlas.Resources.task_eject_leaf.png",
-   "size": 795,
-   "sha256": "2216558e30365faea19ea4b57a9fed554bf189bcff0860c865e9bb9f94e72c7d"
+   "size": 2359,
+   "sha256": "983209047fa025941ebbbc978719a85d50e220069f379716c9603eedc42e6d51"
+  },
+  {
+   "name": "task_eject_leuchtkaefer.png",
+   "res": "UnknownsAtlas.Resources.task_eject_leuchtkaefer.png",
+   "size": 1268,
+   "sha256": "416052e4835eee111f165dcc18a1fe24f53fb060f5b84eaded4ae1846badeb80"
   },
   {
    "name": "task_eject_mist.png",
    "res": "UnknownsAtlas.Resources.task_eject_mist.png",
-   "size": 26063,
-   "sha256": "facfe96eaf15eb3c6ec94ff443089addd3e7efb6b86bedd8bb73b1bae52b260d"
+   "size": 26198,
+   "sha256": "3d28fecad98b074388a0eccd5f7d4faffbdc7b0c1b660d88845f3311b135c2c2"
   },
   {
    "name": "task_eject_mote.png",
@@ -1472,214 +1628,436 @@
    "sha256": "0d6b8b554cb9e0b86e63f7c3431196ad348a64914a420e02fc165c15dd3976dd"
   },
   {
-   "name": "task_eject_moth.png",
-   "res": "UnknownsAtlas.Resources.task_eject_moth.png",
-   "size": 4559,
-   "sha256": "e56eed1743a066a5794b15617966262a557fbe184271f62c962fd2e7aad2a4ec"
+   "name": "task_eject_motte.png",
+   "res": "UnknownsAtlas.Resources.task_eject_motte.png",
+   "size": 2021,
+   "sha256": "556602f3c6635107d294a1c648454db5c6445f4576fb7e83ff8ced0d8a3699b1"
   },
   {
-   "name": "task_eject_night_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_night_bg.jpg",
-   "size": 578781,
-   "sha256": "b2ea8520997750a0b7ff4bea70ff4bcea85fbe0d818ecaf109b21d521ba7b401"
+   "name": "task_eject_motte_l.png",
+   "res": "UnknownsAtlas.Resources.task_eject_motte_l.png",
+   "size": 2715,
+   "sha256": "7d31811edf1eab10ce686d992d9df7af55c58cb45b2154a59e49877f29b31524"
   },
   {
-   "name": "task_eject_owl.png",
-   "res": "UnknownsAtlas.Resources.task_eject_owl.png",
-   "size": 5268,
-   "sha256": "683f647b70990c560311721392ac14d605c735edbeb2a5bfcbb4daebac115428"
+   "name": "task_eject_motte_r.png",
+   "res": "UnknownsAtlas.Resources.task_eject_motte_r.png",
+   "size": 2707,
+   "sha256": "ffcb6d8c71145c532c6519fd82e448168e817e5d68309c9184afa9959c7bc500"
   },
   {
-   "name": "task_eject_owl_eyes.png",
-   "res": "UnknownsAtlas.Resources.task_eject_owl_eyes.png",
-   "size": 6798,
-   "sha256": "a9f8db02d53bd76d9a31a7e2648c5e06f11ae7e455f23930b7cb4e600128a277"
+   "name": "task_eject_museumstuer.png",
+   "res": "UnknownsAtlas.Resources.task_eject_museumstuer.png",
+   "size": 20163,
+   "sha256": "5488aa0f8de867d0c0f713bf129b69d863ef05cf64d9cc2d1b1c9d30e958e3ea"
   },
   {
-   "name": "task_eject_owl_sit.png",
-   "res": "UnknownsAtlas.Resources.task_eject_owl_sit.png",
-   "size": 19124,
-   "sha256": "1febf770cdb93e8bdd5a29950e08515d0e8292e603a936ad850fe292d7e4b5cf"
+   "name": "task_eject_nacht_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_nacht_bg.jpg",
+   "size": 300662,
+   "sha256": "ac74c62d4854f9a4be76d5565490a5ceb30ce743fa63b2524113b9499139af58"
+  },
+  {
+   "name": "task_eject_nebel0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_nebel0.png",
+   "size": 102445,
+   "sha256": "0b86c6d62bf15165aec2ed709fb21c96c8588f4066828f762e09cad359f2861c"
+  },
+  {
+   "name": "task_eject_nebel1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_nebel1.png",
+   "size": 105893,
+   "sha256": "451824862b338b9066381f9d493374f97352edc1963f2e65201c678cef494cc0"
+  },
+  {
+   "name": "task_eject_owl_body.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_body.png",
+   "size": 14849,
+   "sha256": "5a9257c8bde9ada07970cc71561d951137ce666b691a8079e280918485473df3"
+  },
+  {
+   "name": "task_eject_owl_down.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_down.png",
+   "size": 10841,
+   "sha256": "6db2e5bf223c244e5b50204fac450a2e42f4af6f00c148af0e978ced3c8b4d81"
+  },
+  {
+   "name": "task_eject_owl_head.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_head.png",
+   "size": 6464,
+   "sha256": "a1e80e0b57ecac90aa5e4f5ae4153a3df2f32b5a82d2f169501faa90b99cc766"
+  },
+  {
+   "name": "task_eject_owl_head_l.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_head_l.png",
+   "size": 6527,
+   "sha256": "57a13b7500c12f2db0b0b3caa59438f857722445b1cd0cc1c4db8002ccb2018d"
+  },
+  {
+   "name": "task_eject_owl_head_r.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_head_r.png",
+   "size": 6558,
+   "sha256": "d670a58332e5975bcee0bfafcdec9d8e09f3f4d6b84b1789b248cb5557e0981d"
+  },
+  {
+   "name": "task_eject_owl_head_zu.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_head_zu.png",
+   "size": 6560,
+   "sha256": "fa21fa44f25abdc77d8a3074f3e04b683d8ab1c5f475aeff13d38a3fbda01898"
+  },
+  {
+   "name": "task_eject_owl_mid.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_mid.png",
+   "size": 6312,
+   "sha256": "88ff63a7f050a9f8cdf35ba828e60355690e9a2a79c194e7acc1faaa4c974040"
+  },
+  {
+   "name": "task_eject_owl_up.png",
+   "res": "UnknownsAtlas.Resources.task_eject_owl_up.png",
+   "size": 11944,
+   "sha256": "ae850ef145a2576314c08493ea80ab3a51deb3abda04d46a1506f32bfcaea6ac"
   },
   {
    "name": "task_eject_paddle.png",
    "res": "UnknownsAtlas.Resources.task_eject_paddle.png",
-   "size": 4190,
-   "sha256": "4a2d24c419ebfcf34e0a63d5b580fe95c2378b1ec5559236223910618a4d34c9"
+   "size": 4166,
+   "sha256": "1f8b0beda43cb0e372c425d091de1e02b034f566c926f4671eb7af700b35a952"
+  },
+  {
+   "name": "task_eject_pfosten.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pfosten.png",
+   "size": 4257,
+   "sha256": "42d7e131ccebaeabc9adb3fd62692611d4a0978682028fc1d939f8cb7c8a8850"
   },
   {
    "name": "task_eject_pk_bat.png",
    "res": "UnknownsAtlas.Resources.task_eject_pk_bat.png",
-   "size": 3272,
-   "sha256": "a3e5098e599657f8e3078732353bfb734a4fbdf2368b2d0c3ce04d00ae651b85"
+   "size": 4795,
+   "sha256": "289d52dc773b44d35910fa8210eef6de604425c456bae0d2394930ceeaea6320"
   },
   {
-   "name": "task_eject_pk_cannon.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_cannon.png",
-   "size": 34826,
-   "sha256": "7a19b0c19f1b521ee3d682c8337d6b9598a65ab4a7e897b1b7a75b7b5eb21ca4"
+   "name": "task_eject_pk_becken.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_becken.png",
+   "size": 17035,
+   "sha256": "f303e71b837d5fb9cb0a1c1a9c24ef0ebc8ed0064363f65d263d867ae8ed6ba0"
   },
   {
-   "name": "task_eject_pk_cannon_cart.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_cannon_cart.png",
-   "size": 31373,
-   "sha256": "3a251a3486c759dbdbf7ec2a88542a7fa19b3d00324256296946ea6de31d41ea"
+   "name": "task_eject_pk_boot_h.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_boot_h.png",
+   "size": 13957,
+   "sha256": "fb40f3baff89a2d78fbad86b57b4ad3d52bd041b3795dd3432dc68d18a3f5909"
   },
   {
-   "name": "task_eject_pk_carousel_base.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_carousel_base.png",
-   "size": 42008,
-   "sha256": "696be8a6e5d9eff3c793ee5ba464b0df0583e82afd3e47380194228cdd1163fa"
+   "name": "task_eject_pk_boot_v.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_boot_v.png",
+   "size": 20424,
+   "sha256": "d92c9d8aeb26f05b4bc2e938a1a36e10d4dc7d3d68432e04650de77e8b832c34"
   },
   {
-   "name": "task_eject_pk_carousel_core.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_carousel_core.png",
-   "size": 23309,
-   "sha256": "b17f9c6eb532e35261facdfd7716f84ee56184fd891af84d3af553ea7fe5839a"
+   "name": "task_eject_pk_clown_arm.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_arm.png",
+   "size": 5281,
+   "sha256": "dad6e380a2b2b5a2f79f40eaf962ba4e8504f13e3199d93ce6470c600173e967"
   },
   {
-   "name": "task_eject_pk_carousel_top.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_carousel_top.png",
-   "size": 160485,
-   "sha256": "ce0b39ee0855047c213524701c81be34440ad1f8ec5d639144c82d8d7847a434"
+   "name": "task_eject_pk_clown_koerper.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_koerper.png",
+   "size": 23268,
+   "sha256": "c89b0d38e15bea970fad2e900ddf143cc543b4bf85364cdb16e2526cef81f6dd"
   },
   {
-   "name": "task_eject_pk_clown_body.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_body.png",
-   "size": 30221,
-   "sha256": "2b6608b88ce67ef72063d0267ace43476380a09fa4db2e9dd08a0a8f7c390d89"
+   "name": "task_eject_pk_clown_kopf0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf0.png",
+   "size": 17035,
+   "sha256": "99e854d5d934e761dc65a746f4d46a35ee5792173c9aa7ba6f55fc7003788545"
   },
   {
-   "name": "task_eject_pk_clown_eyes.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_eyes.png",
-   "size": 1866,
-   "sha256": "6f000063c0010b9c5cb7817175b69b009102ee52088cfedf9f61f90567c8cdba"
+   "name": "task_eject_pk_clown_kopf1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf1.png",
+   "size": 17038,
+   "sha256": "b986a48615510806ab81cce3fe71dfa899f09f651d0156e90115af85728eef65"
   },
   {
-   "name": "task_eject_pk_clown_head.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_head.png",
-   "size": 33113,
-   "sha256": "9ceec3bb4586abaec8ee3895443f3c3555ae0bff9e1636d5e65089cc90d18099"
+   "name": "task_eject_pk_clown_kopf2.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf2.png",
+   "size": 17307,
+   "sha256": "78738933bf19eb5bfeecf38c04b543149c8c4fe54decd247c0be03d16f36b40b"
   },
   {
-   "name": "task_eject_pk_coaster.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_coaster.png",
-   "size": 7570,
-   "sha256": "e299a0c49afc7f786ce2bb967602e859c79133c82657036a8d3ccd4213035100"
+   "name": "task_eject_pk_clown_kopf3.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf3.png",
+   "size": 17195,
+   "sha256": "098dc0a5aad6d6cf898da58b0f3a038b8a10eccfac106c266c1fd700b78cd87a"
   },
   {
-   "name": "task_eject_pk_confetti.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_confetti.png",
-   "size": 95,
-   "sha256": "3bcbfb939a4aeacee96ddb5f9799ca5a1088d9e2dfd11cafcadc8e4b0a83ce20"
+   "name": "task_eject_pk_clown_kopf4.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf4.png",
+   "size": 17174,
+   "sha256": "cb703d3746b9c4f18c24e6c1fa728b56be83acc0bdcea84047385da3235c1317"
   },
   {
-   "name": "task_eject_pk_counter.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_counter.png",
-   "size": 7504,
-   "sha256": "0ef63ebdd72b0640806cdb1e24ffcdc5611ed1e2ffb8eda3016bafa93ab14605"
+   "name": "task_eject_pk_clown_kopf5.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_clown_kopf5.png",
+   "size": 17791,
+   "sha256": "5e50c27c42a7941c3ca1c8c7081754eb3e70892ed90f2f318454f832c715184d"
   },
   {
    "name": "task_eject_pk_fair_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_pk_fair_bg.jpg",
-   "size": 461285,
-   "sha256": "d8ebdea40172f9c6639679ad258dd7436672f9c2259f5b76f0db8f0d15a2b828"
-  },
-  {
-   "name": "task_eject_pk_ferris_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_ferris_bg.jpg",
-   "size": 497727,
-   "sha256": "5c3ab4013bd43a0454b750bbc7dd67141c7f772af668c19489c0c6d586654f5a"
-  },
-  {
-   "name": "task_eject_pk_flume_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_flume_bg.jpg",
-   "size": 655597,
-   "sha256": "36d474b48c36e2ca3f2138b3c56fa9eea5eeb500bce4eb06d1f60d6202a7decb"
+   "size": 273672,
+   "sha256": "3ea7f64d05a1dda2670ac95ea55c9be3c3c3a00339669e3c1fb7f2a1e9f6ba18"
   },
   {
    "name": "task_eject_pk_ghost_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_pk_ghost_bg.jpg",
-   "size": 329880,
-   "sha256": "ea71de04e182977c8b2a750607bcfe506de8abe3f3321ab1314e6f74b0a332d3"
+   "size": 264695,
+   "sha256": "46d0f73cf4d3dcf46ea1f545d8357abddb6ca69cf02e2afbebf393688ff94744"
   },
   {
    "name": "task_eject_pk_ghostcar.png",
    "res": "UnknownsAtlas.Resources.task_eject_pk_ghostcar.png",
-   "size": 13986,
-   "sha256": "47ad0d359da6948ac245296de9e4e647b6577dd26a33ff6d221b9f2ec1b5030c"
+   "size": 17599,
+   "sha256": "dfba62c4fa0e6999124d6c37774be48cc97e6cedb4b572351242d0b09a96112c"
   },
   {
-   "name": "task_eject_pk_gondola_back.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_gondola_back.png",
-   "size": 6608,
-   "sha256": "ae34906fc5e0a9f2fec30ddd8ea600e2b13c74f79054a42d1f5bfccfb57875bd"
+   "name": "task_eject_pk_ghostcar_back.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_ghostcar_back.png",
+   "size": 6883,
+   "sha256": "1ee572c0770d0a80ce18232f5c816bd96aa2cec9b383fff68f096ae3c894ed5c"
   },
   {
-   "name": "task_eject_pk_gondola_front.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_gondola_front.png",
-   "size": 5125,
-   "sha256": "c5beb77ba9ec5e4d5d65a917a54c25909b571e86a1c4b249c9ee341845342a7a"
+   "name": "task_eject_pk_glas.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_glas.png",
+   "size": 2650,
+   "sha256": "e007981c12b44072911e5573f8829e5b7587d4f4228c3a93f193589cc6b877f6"
   },
   {
-   "name": "task_eject_pk_horse.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_horse.png",
-   "size": 40265,
-   "sha256": "584fa055011abf05b3379c16bedb94599c25c333cfce41b2d40acaf0ecd39c4c"
+   "name": "task_eject_pk_gondel_h.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_gondel_h.png",
+   "size": 7472,
+   "sha256": "5b58d72fd8e31377db5e77a853e8e2ce674cc593584935250d3925ae13e2e071"
   },
   {
-   "name": "task_eject_pk_kernel.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_kernel.png",
-   "size": 3184,
-   "sha256": "f34a6f8a39306787ac6e64c66c003efc2f6796cc7d3e433ab02fad3600d58742"
+   "name": "task_eject_pk_gondel_v.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_gondel_v.png",
+   "size": 12488,
+   "sha256": "89556eff4056fc3e40a4f60178f5aecb84147a9a2a62b452658c18020c525a2b"
   },
   {
-   "name": "task_eject_pk_log.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_log.png",
-   "size": 20854,
-   "sha256": "71267f76b3ec32861856bf5ba4c70d525d1e55bd3fb5648d49ed019a5d2291ea"
+   "name": "task_eject_pk_kar_dach.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_dach.png",
+   "size": 57498,
+   "sha256": "7bbd63f09dd826f8a84305451eeabcd7ca215e781c56173131fb0f31b64ba9d1"
   },
   {
-   "name": "task_eject_pk_loop_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_loop_bg.jpg",
-   "size": 355323,
-   "sha256": "1234d5127b25eea67eb98dbb16c79efe2481438063c273108ba5e3ff63bc3ca1"
+   "name": "task_eject_pk_kar_licht_dach0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_licht_dach0.png",
+   "size": 14915,
+   "sha256": "66d3d2c3e852d27fded071151cfeaf5f885663206431dc242c096a0891582770"
+  },
+  {
+   "name": "task_eject_pk_kar_licht_dach1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_licht_dach1.png",
+   "size": 15064,
+   "sha256": "fbd383cc92650daedcff01455bc75d59c897d5a750f8497e54cf055220dcebeb"
+  },
+  {
+   "name": "task_eject_pk_kar_licht_podest0.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_licht_podest0.png",
+   "size": 12167,
+   "sha256": "1b36c447bc95cbf2bc2d077ce75757983b3ff56a7b0b3bb883c0543b38954909"
+  },
+  {
+   "name": "task_eject_pk_kar_licht_podest1.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_licht_podest1.png",
+   "size": 12046,
+   "sha256": "5bcd6f58c30d9f7ed5c25a8193414c41ed5e6e4f6a43cc8994cafa0c183159a4"
+  },
+  {
+   "name": "task_eject_pk_kar_pferda00.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferda00.png",
+   "size": 19543,
+   "sha256": "82b9bf8d16e23ba95a02439c9017ba42ca2c971d20dadc1c1e43272853a6196e"
+  },
+  {
+   "name": "task_eject_pk_kar_pferda22.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferda22.png",
+   "size": 20183,
+   "sha256": "ee645d5c455818452b5f8d7057cd0bed2c25b459e72576b4ac9c0886a68accde"
+  },
+  {
+   "name": "task_eject_pk_kar_pferda45.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferda45.png",
+   "size": 13558,
+   "sha256": "5f8058d98b17fbbd68fe12abcf48dcd6198496e465b0ab871ea7a7d62f6ecc3a"
+  },
+  {
+   "name": "task_eject_pk_kar_pferda67.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferda67.png",
+   "size": 11172,
+   "sha256": "2e0b109980633ab770da83503a090e963b4e0949ea59de1623e26d9ee0bf8a8f"
+  },
+  {
+   "name": "task_eject_pk_kar_pferda90.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferda90.png",
+   "size": 8707,
+   "sha256": "bf8ce250aecbdae638d8ad69870f2d1a56a45e792f28aa89691f8a540036a8e9"
+  },
+  {
+   "name": "task_eject_pk_kar_pferdz22.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferdz22.png",
+   "size": 20044,
+   "sha256": "9efee3adf65e1bf2bac9dc632d642bc049a9927efcfe2c4a608f62061b9a542f"
+  },
+  {
+   "name": "task_eject_pk_kar_pferdz45.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferdz45.png",
+   "size": 13272,
+   "sha256": "a664bca36de00c87be715277bae64a1ad881bbd2bc70ed2eb2da3ec8212fe8bc"
+  },
+  {
+   "name": "task_eject_pk_kar_pferdz67.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferdz67.png",
+   "size": 11058,
+   "sha256": "91052c2ae3b0003d0ddc6bd6fcff2fdf66a2d1914603cb6510ceee630410c00f"
+  },
+  {
+   "name": "task_eject_pk_kar_pferdz90.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_pferdz90.png",
+   "size": 7734,
+   "sha256": "9e1ea569d8ccfc9289db585487e517dd5ffcbfeae757b043788b24422489bcf8"
+  },
+  {
+   "name": "task_eject_pk_kar_podest.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_podest.png",
+   "size": 59885,
+   "sha256": "7b5783a7836f8270641495ac45c53930d80b019b67d1b0a9d27fc99c5f6ec4a2"
+  },
+  {
+   "name": "task_eject_pk_kar_saeule.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_saeule.png",
+   "size": 27995,
+   "sha256": "a7f1208d519e1082be58d359d62b079810f5e3aa6e8c57930a1fd7c341058057"
+  },
+  {
+   "name": "task_eject_pk_kar_stange.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_kar_stange.png",
+   "size": 5779,
+   "sha256": "7fe4173ca84812c4d7a81ffe7d53a3fb56dd42eb2fdc90e2d02db7dcf8a7ce03"
+  },
+  {
+   "name": "task_eject_pk_konfetti.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_konfetti.png",
+   "size": 756,
+   "sha256": "1a681d08e6746db7050999492d60d963552fd294b63c53fd8cefb437ee534dab"
+  },
+  {
+   "name": "task_eject_pk_lafette.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_lafette.png",
+   "size": 35351,
+   "sha256": "22a47d2de8f29a7957399a2a03c50786d31fe64d2784aa476762cabddea66515"
+  },
+  {
+   "name": "task_eject_pk_looping_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_looping_bg.jpg",
+   "size": 348438,
+   "sha256": "26077e910188301cb7b5df9605f5489063bebee79fdfd48cb3cb4e92d264259a"
+  },
+  {
+   "name": "task_eject_pk_maschine.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_maschine.png",
+   "size": 69088,
+   "sha256": "0ecd54195895fb21e832cc767c630ab09a65c9049931366aef6914b370554841"
+  },
+  {
+   "name": "task_eject_pk_maw_back.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_maw_back.png",
+   "size": 17487,
+   "sha256": "195eebfca43ce6949cabff01751a1e81db6f83cfb3f0ba83549686c4382159a4"
   },
   {
    "name": "task_eject_pk_maw_jaw.png",
    "res": "UnknownsAtlas.Resources.task_eject_pk_maw_jaw.png",
-   "size": 33442,
-   "sha256": "402b4083f7b0158e1beaa9ef7af24e53a7e362d087453eb6eccd7af624d75f1d"
+   "size": 71770,
+   "sha256": "4960f8bfa3433e31f5a813d1cc4b217fc169418b03e4c0aa11f6d14c309dceb6"
+  },
+  {
+   "name": "task_eject_pk_maw_lid.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_maw_lid.png",
+   "size": 5414,
+   "sha256": "b3ba0366456ee7a020fca9d2bd0bb6752a24f945155d2aa86f084fba3f144dce"
+  },
+  {
+   "name": "task_eject_pk_maw_pupil.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_maw_pupil.png",
+   "size": 2357,
+   "sha256": "2941f277a86934ebc406ff00e9cf547b4442bda6696964b9fed25188c40c04ce"
   },
   {
    "name": "task_eject_pk_maw_top.png",
    "res": "UnknownsAtlas.Resources.task_eject_pk_maw_top.png",
-   "size": 110380,
-   "sha256": "b70c3c58003f7632303280e4f31239cbbc82902003fb00e56adaad1e26c4de31"
+   "size": 91900,
+   "sha256": "239257f2fdd96557ad59dd3d20c52588b3bba776ddd2867a4ab326cab5b2ca58"
   },
   {
-   "name": "task_eject_pk_pool_fg.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_pool_fg.png",
-   "size": 268298,
-   "sha256": "a68f5b16d0ac5ef1bc9ee5c7c805efd7a2bdd906d6d0b822780225b4c30d01f3"
+   "name": "task_eject_pk_popkorn.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_popkorn.png",
+   "size": 2445,
+   "sha256": "1f8950914aaa66a4563c68f9568495c8efbecabd24756b97c69dbd397ca20a1b"
   },
   {
-   "name": "task_eject_pk_popper.png",
-   "res": "UnknownsAtlas.Resources.task_eject_pk_popper.png",
-   "size": 52660,
-   "sha256": "e508c0c94d28985c38e0916bffef09aaef020de1ddf8eeedde63f65723df206b"
+   "name": "task_eject_pk_rad_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_rad_bg.jpg",
+   "size": 308147,
+   "sha256": "15feb51f7994fd2c0b70b6a8ebaaffa24ff5507a96dcce5806b60387ead2daf7"
   },
   {
-   "name": "task_eject_placard.png",
-   "res": "UnknownsAtlas.Resources.task_eject_placard.png",
-   "size": 12532,
-   "sha256": "dd409ce35796bad9ed2e045aed43beb31ae0baccc186de4449d43e4519a65405"
+   "name": "task_eject_pk_rinne.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_rinne.png",
+   "size": 14570,
+   "sha256": "dfee90d2a633b9ff196751943205af5d2d488d16da03f1d9d8b789befe11c6f4"
   },
   {
-   "name": "task_eject_plank.png",
-   "res": "UnknownsAtlas.Resources.task_eject_plank.png",
-   "size": 2155,
-   "sha256": "a93e3c270cd3a91db7ef02a4b239b4335e16018038d170597419f657cfbbcc90"
+   "name": "task_eject_pk_rohr.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_rohr.png",
+   "size": 34167,
+   "sha256": "b39b2a9232ee17f5f351f9e6a80a280d8e3dd58d648aadebc1a14777da64eb34"
+  },
+  {
+   "name": "task_eject_pk_rohr_mund.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_rohr_mund.png",
+   "size": 6150,
+   "sha256": "4e107b9e9d7592fb26850b2fbad3fee9fa00d5865ff6820fe75518798ce9220d"
+  },
+  {
+   "name": "task_eject_pk_theke.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_theke.png",
+   "size": 47797,
+   "sha256": "1bca6d040094002ce9a9ab59db0aedf903e3a494cad64e78d4b7b6fd724b4cd0"
+  },
+  {
+   "name": "task_eject_pk_tueten.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_tueten.png",
+   "size": 12214,
+   "sha256": "21873a3ee2cafe0215c0041bf1270719aa2abbc84e1494cfcdeda0f0f47e45aa"
+  },
+  {
+   "name": "task_eject_pk_wagen_h.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_wagen_h.png",
+   "size": 3909,
+   "sha256": "f6b5d295bf86354fa9380f9030e853dba02e1df80d6dd2b9fdab6e76e7cfebf1"
+  },
+  {
+   "name": "task_eject_pk_wagen_v.png",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_wagen_v.png",
+   "size": 10559,
+   "sha256": "5c3652bd72455d111867d1f0c5a2ed012d0d00dc3965788a6f1d29d11a879752"
+  },
+  {
+   "name": "task_eject_pk_wasserbahn_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_pk_wasserbahn_bg.jpg",
+   "size": 370536,
+   "sha256": "a4204c03668ec14c7d7d03a9709bafe48d170bac08f1beb8a76a8a4eede96508"
   },
   {
    "name": "task_eject_puff.png",
@@ -1694,52 +2072,94 @@
    "sha256": "9db455a90a3a8399ce245d54a4c2afe6ead0f8ebf044472ba96849376b17a856"
   },
   {
-   "name": "task_eject_reeds.png",
-   "res": "UnknownsAtlas.Resources.task_eject_reeds.png",
-   "size": 86570,
-   "sha256": "84cd222184a696f2180fcde55585a4549a032e55d982fc3ddd9a86c07a7789d8"
+   "name": "task_eject_regen.png",
+   "res": "UnknownsAtlas.Resources.task_eject_regen.png",
+   "size": 388,
+   "sha256": "3ed05a50168a156aa4e7ea272a1348c2408d03d2cc93830e7f3439d3455c2bf2"
   },
   {
-   "name": "task_eject_ripple.png",
-   "res": "UnknownsAtlas.Resources.task_eject_ripple.png",
-   "size": 4913,
-   "sha256": "d41d9d3ff991268bc6ae6bef7da1b0237c134c9b8b0b59c0b44ddadbb3cc27d2"
+   "name": "task_eject_rex_hals.png",
+   "res": "UnknownsAtlas.Resources.task_eject_rex_hals.png",
+   "size": 45377,
+   "sha256": "a1309dc9e6fbe38621b9edf556ebb4193902e9600845792a177a4fb34f9af50f"
+  },
+  {
+   "name": "task_eject_rex_kiefer.png",
+   "res": "UnknownsAtlas.Resources.task_eject_rex_kiefer.png",
+   "size": 28577,
+   "sha256": "2f17d3709b66a9211be5cb5b8c6006439495efde29636e3a91166fc89f593129"
+  },
+  {
+   "name": "task_eject_rex_kopf.png",
+   "res": "UnknownsAtlas.Resources.task_eject_rex_kopf.png",
+   "size": 85269,
+   "sha256": "1f97d0f6ecc6cff5c6a5737fa4d515548d2e99162f1f6d87b2fe1f28c8a50732"
+  },
+  {
+   "name": "task_eject_ring.png",
+   "res": "UnknownsAtlas.Resources.task_eject_ring.png",
+   "size": 6244,
+   "sha256": "847938fe239acdc2863fcfa19b5d0c869981e623cadc3422ad1659dbd07bf7ea"
   },
   {
    "name": "task_eject_river_bg.jpg",
    "res": "UnknownsAtlas.Resources.task_eject_river_bg.jpg",
-   "size": 554392,
-   "sha256": "003b6c49cf73c89b8d464ce6373757e3ab19f50876fbbb53d822822ec0135e01"
+   "size": 396557,
+   "sha256": "0c85f59a137d5c6477ac166be3cd39f744e4c3840ad96c46017b9ee7a7a9142b"
   },
   {
-   "name": "task_eject_rock.png",
-   "res": "UnknownsAtlas.Resources.task_eject_rock.png",
-   "size": 2838,
-   "sha256": "97028a3d9ead429848246f116203d6474d43612bdb3e62c715f9312b225f5d0c"
+   "name": "task_eject_river_glitter.png",
+   "res": "UnknownsAtlas.Resources.task_eject_river_glitter.png",
+   "size": 12131,
+   "sha256": "c5dae9565ecb7f215c9b5b76bd7a2629de9bdb8142dc0cdc63d618b9ef5a52e1"
   },
   {
-   "name": "task_eject_sarc_base.png",
-   "res": "UnknownsAtlas.Resources.task_eject_sarc_base.png",
-   "size": 52218,
-   "sha256": "716310fdf014e8232b9c70b568e6e3bdfdd1d59ea6a17a0855199a24d757196f"
+   "name": "task_eject_river_reeds.png",
+   "res": "UnknownsAtlas.Resources.task_eject_river_reeds.png",
+   "size": 30925,
+   "sha256": "65c0fc174f160ee86aab38e831088f1eb0a1d17a215dcf13c218cbae7bb1a530"
   },
   {
-   "name": "task_eject_sarc_lid.png",
-   "res": "UnknownsAtlas.Resources.task_eject_sarc_lid.png",
-   "size": 51869,
-   "sha256": "68e238e3c73dec821f67340bd591c2db885680b1a2df5f68b877ab0f79574973"
+   "name": "task_eject_river_ring.png",
+   "res": "UnknownsAtlas.Resources.task_eject_river_ring.png",
+   "size": 6290,
+   "sha256": "e8fe2d7dc176aa23830b8239dd5fd327c9ec732ec51ad8432b628f75f8430a7e"
   },
   {
-   "name": "task_eject_splinter.png",
-   "res": "UnknownsAtlas.Resources.task_eject_splinter.png",
-   "size": 2184,
-   "sha256": "ee2734282c8ba902f018e555e6786f472659d81add947ed5e393c7fc4af3ab40"
+   "name": "task_eject_sarg_deckel.png",
+   "res": "UnknownsAtlas.Resources.task_eject_sarg_deckel.png",
+   "size": 59093,
+   "sha256": "fdb83633de729af2ecf59b593063ab3eef4230d12e54ea3f534de7a5f8e6aac2"
   },
   {
-   "name": "task_eject_stand.png",
-   "res": "UnknownsAtlas.Resources.task_eject_stand.png",
-   "size": 86370,
-   "sha256": "c9bc8c783925485d596db8caf25a23ee70aec4b9badf5e42172e3064a42ae65a"
+   "name": "task_eject_sarg_hinten.png",
+   "res": "UnknownsAtlas.Resources.task_eject_sarg_hinten.png",
+   "size": 20434,
+   "sha256": "13bb0be2643fee39a435af055f04d0ea5d9ab15ea041f87ac197ce2491c2ed9d"
+  },
+  {
+   "name": "task_eject_sarg_vorn.png",
+   "res": "UnknownsAtlas.Resources.task_eject_sarg_vorn.png",
+   "size": 62285,
+   "sha256": "98b951909ccb50f395e805d038c52b5f4a0871f377da1c7a76a153363e65386a"
+  },
+  {
+   "name": "task_eject_span.png",
+   "res": "UnknownsAtlas.Resources.task_eject_span.png",
+   "size": 1698,
+   "sha256": "a30b610997a8f0d8fcc737df2099cff5f7cc7a92c296c3d70877039f53274170"
+  },
+  {
+   "name": "task_eject_spot.png",
+   "res": "UnknownsAtlas.Resources.task_eject_spot.png",
+   "size": 4628,
+   "sha256": "e531a4d9757a0bb20296f35433645f13ea6ecded2842f71d369e2506353043f2"
+  },
+  {
+   "name": "task_eject_strahl.png",
+   "res": "UnknownsAtlas.Resources.task_eject_strahl.png",
+   "size": 3737,
+   "sha256": "ebbca6ed8789fb732bb7749dd50c3dfcdfa7bdf5e4a67c856aacd9a6966c26e7"
   },
   {
    "name": "task_eject_streak.png",
@@ -1748,52 +2168,94 @@
    "sha256": "7bb6d4ebbc50d5bd6f5e88c4bee0c8576685b6737691e24da12b59e497f190f7"
   },
   {
-   "name": "task_eject_tomb_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_tomb_bg.jpg",
-   "size": 843895,
-   "sha256": "380dccdff0f45f3939a2edfcdbdf4b02f6936a4fa56f37fc830b85cb6898b401"
-  },
-  {
-   "name": "task_eject_tomb_pillar.png",
-   "res": "UnknownsAtlas.Resources.task_eject_tomb_pillar.png",
-   "size": 8215,
-   "sha256": "f8b9db963cad53921d729a36b7583dc1f639430ef18c665ce6c46a654ecdf9ae"
+   "name": "task_eject_tal_bg.jpg",
+   "res": "UnknownsAtlas.Resources.task_eject_tal_bg.jpg",
+   "size": 340113,
+   "sha256": "f7c99a5de0084d270ca69a45a9ab77b1db5b01585f4ed15e8ea05aa82cfa0e2d"
   },
   {
    "name": "task_eject_trap_leaf.png",
    "res": "UnknownsAtlas.Resources.task_eject_trap_leaf.png",
-   "size": 32102,
-   "sha256": "62646edce7a83c8157b76fa9cb953c3b3e55964dca5ca43de6ce4d7674a4058d"
+   "size": 28275,
+   "sha256": "b741a2391342e18a3ce1bd5f4856ffc9bfb31c52a1de9c4679f33780716bf417"
   },
   {
-   "name": "task_eject_trex_head.png",
-   "res": "UnknownsAtlas.Resources.task_eject_trex_head.png",
-   "size": 203689,
-   "sha256": "6a2f4d85c02b90d01fd602540da67de12a5cf40aa0b078b56aa143a584713701"
+   "name": "task_eject_trap_leaf40.png",
+   "res": "UnknownsAtlas.Resources.task_eject_trap_leaf40.png",
+   "size": 18821,
+   "sha256": "e0c6b42e3b2cf033e011bfe0d0e976873c4bdfeaab22177adb98977c9ddb8304"
   },
   {
-   "name": "task_eject_trex_jaw.png",
-   "res": "UnknownsAtlas.Resources.task_eject_trex_jaw.png",
-   "size": 103085,
-   "sha256": "0302c5398d828309d36d73fa72fe83c94e80e272f93b24364fabf906301f7924"
+   "name": "task_eject_trap_leaf70.png",
+   "res": "UnknownsAtlas.Resources.task_eject_trap_leaf70.png",
+   "size": 11422,
+   "sha256": "fd3ceb70e35a6da8ab8af19f3fe748f7694c671ca0f8f338b9576e749729eb9f"
   },
   {
-   "name": "task_eject_trex_vert.png",
-   "res": "UnknownsAtlas.Resources.task_eject_trex_vert.png",
-   "size": 11191,
-   "sha256": "1b546a2d3bca84353770dc3e92c6884f621876e6b364108ded0b81be938860b7"
-  },
-  {
-   "name": "task_eject_valley_bg.jpg",
-   "res": "UnknownsAtlas.Resources.task_eject_valley_bg.jpg",
-   "size": 420273,
-   "sha256": "8fb8f11a892ccbb08170c25d0eddf115adfa32874de7e8b8423e3d2c526940fc"
+   "name": "task_eject_trap_leaf90.png",
+   "res": "UnknownsAtlas.Resources.task_eject_trap_leaf90.png",
+   "size": 4607,
+   "sha256": "87baadb95a6552e64479b5c3208aacfe6d4fccef1dca030f91e08e65c5db3433"
   },
   {
    "name": "task_eject_vignette.png",
    "res": "UnknownsAtlas.Resources.task_eject_vignette.png",
    "size": 19777,
    "sha256": "184d66f31507ea074986dde1d60bae902df4a14997ddc7dfaaf45ac5fa1eac21"
+  },
+  {
+   "name": "task_eject_vitrine.png",
+   "res": "UnknownsAtlas.Resources.task_eject_vitrine.png",
+   "size": 26776,
+   "sha256": "cfedaa9d96d1dea70c3915f487f47f0cfa0745871e538578a55a17b9a5c65429"
+  },
+  {
+   "name": "task_eject_vitrinenglas.png",
+   "res": "UnknownsAtlas.Resources.task_eject_vitrinenglas.png",
+   "size": 3048,
+   "sha256": "c18d25caa7018a1adfe6ac2ae76a6b0e021c7db19e8dbac4c9498718ecca9eee"
+  },
+  {
+   "name": "task_eject_vitrinenschild.png",
+   "res": "UnknownsAtlas.Resources.task_eject_vitrinenschild.png",
+   "size": 9082,
+   "sha256": "ab8168013bdb5ee966d6fe48207c06eb318cf69ace20c110f4e73407eb80a2f0"
+  },
+  {
+   "name": "task_eject_waechter_a.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_a.png",
+   "size": 23606,
+   "sha256": "53603afc2c5faa17e6b39f272d77bf73145b2bce191e157fcd2c377683c72584"
+  },
+  {
+   "name": "task_eject_waechter_b.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_b.png",
+   "size": 24006,
+   "sha256": "07be729a2a0fd220bdecccb72c517b52029c5b48fc37d2ec038581699167a84e"
+  },
+  {
+   "name": "task_eject_waechter_k_a.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_k_a.png",
+   "size": 11551,
+   "sha256": "3de32d322244b66124172f725b0483b15cec08774046e67038273053982d327e"
+  },
+  {
+   "name": "task_eject_waechter_k_steh.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_k_steh.png",
+   "size": 11323,
+   "sha256": "c98d55680322ffa7bb91bad6018312a9fca7eb80c9073495066fb4733384e70c"
+  },
+  {
+   "name": "task_eject_waechter_k_wurf.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_k_wurf.png",
+   "size": 11420,
+   "sha256": "46aff8c4ff94db63f094aed390c5bda8a8e1c2f2bad671c4a8599681ae5475ab"
+  },
+  {
+   "name": "task_eject_waechter_steh.png",
+   "res": "UnknownsAtlas.Resources.task_eject_waechter_steh.png",
+   "size": 23045,
+   "sha256": "ac58fefd843b2128b6b7ca3bded86330ec67310723d72554ae514cc5e439679d"
   },
   {
    "name": "task_emitter.png",
@@ -3754,68 +4216,68 @@
   {
    "name": "train_consoles_0.png",
    "res": "UnknownsAtlas.Maps.train.train_consoles_0.png",
-   "size": 681409,
-   "sha256": "4a6cea8af42520d41504c73e04fffab79fc343a6e318742d7ebd4d6adaac952e"
+   "size": 870312,
+   "sha256": "af939ecfc6c4613d17007cd2238b818742857003405bcb4f57514253672baa66"
   },
   {
    "name": "train_consoles_1.png",
    "res": "UnknownsAtlas.Maps.train.train_consoles_1.png",
-   "size": 80350,
-   "sha256": "6692bbf2ca3d930ac61b92709334cc4b409c2ed0fc92fc76c216cde07917cee8"
+   "size": 112585,
+   "sha256": "e9410dcb83cf0534e15479173c731321901f227dac67ef96550d7438d6c758a7"
   },
   {
    "name": "train_consoles_2.png",
    "res": "UnknownsAtlas.Maps.train.train_consoles_2.png",
-   "size": 80654,
-   "sha256": "4d4e71793b73c378536825426342ba81681f440e8f2b2da74ac2766a03835208"
+   "size": 48623,
+   "sha256": "cfe372517c3120b510fcfe7e5867d86af0aee7014bdae98313b8becc9face65c"
   },
   {
    "name": "train_floor_0.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_0.png",
-   "size": 939560,
-   "sha256": "f11043d88fdf6ef99390d9b0d2efafdbeb234b40264358c4128642216048ab02"
+   "size": 709335,
+   "sha256": "bcba05ba3c05b8539cec7fd7d02d2965a0165649157ec3ededa2a308e70ed8b7"
   },
   {
    "name": "train_floor_1.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_1.png",
-   "size": 925590,
-   "sha256": "6010e80db050b04d8a8f867bcb6ad34f45bc064ebab9517cbe677934d4f5832a"
+   "size": 738419,
+   "sha256": "820a058007e3451041059d5a950a203c8d01f4304fc803fb4fe7d3b6a9cc7a19"
   },
   {
    "name": "train_floor_2.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_2.png",
-   "size": 892494,
-   "sha256": "c413cd17c2ad0d07df8cf317b94f021b310e37bfac8ce62388c9386a83a64251"
+   "size": 782885,
+   "sha256": "0263e9b9115d5e8e3825e27c5fa9fc3074eefee115b4bad92b9a9cdfde73a46f"
   },
   {
    "name": "train_floor_3.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_3.png",
-   "size": 546660,
-   "sha256": "4b07f12da7038cc83ae412f9fb3e709a770bc656a8053e46a2acaa65802f3df9"
+   "size": 764283,
+   "sha256": "0d1f5940ec27d83a30c7611da93ad7540d07607f8c20a36057d1211154408a44"
   },
   {
    "name": "train_floor_4.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_4.png",
-   "size": 542321,
-   "sha256": "371333d263561b1a86ad838b04c77c7a5095365302f57e777103b1028712b2ec"
+   "size": 426500,
+   "sha256": "6628b93fc33fa822819998cc29128d6831ee20d86b49d23fb50c90892504fcca"
   },
   {
    "name": "train_floor_5.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_5.png",
-   "size": 616252,
-   "sha256": "d498259f8b91a9923ba873d15483562cfae31aa15f89fc30decd00f624511259"
+   "size": 701824,
+   "sha256": "07a5d4b3c950093db841546269a840721b314d34cd543bd41415d7517e2e9d18"
   },
   {
    "name": "train_floor_6.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_6.png",
-   "size": 658909,
-   "sha256": "b82ef2b885b0252bc8e99179a131312705c7cb19d9c4c04967f1adf0165f4290"
+   "size": 480118,
+   "sha256": "618250097e3f0c5b425a9a3ec33b36b7c6423547ebd9c5fae955b788520b68f3"
   },
   {
    "name": "train_floor_7.png",
    "res": "UnknownsAtlas.Maps.train.train_floor_7.png",
-   "size": 82765,
-   "sha256": "393e78681c9cd01c9f1439fa9910c32505835563de0ca1c3b21f454951c6ed12"
+   "size": 106304,
+   "sha256": "f21a199d0dedbc593b93044787bab145c8667aaafc15369cf8376c7dedf6234b"
   },
   {
    "name": "train_fx_fire.png",
@@ -3850,26 +4312,26 @@
   {
    "name": "train_props_0.png",
    "res": "UnknownsAtlas.Maps.train.train_props_0.png",
-   "size": 389527,
-   "sha256": "29e07d06eadb23d5befbcd214b283e05d9205948065681b20fc75552fada9fb3"
+   "size": 678016,
+   "sha256": "a2eb7b2678c5ce607da3802404b61b308227f85ed35dd3a78b5701a8c5f312c7"
   },
   {
    "name": "train_props_1.png",
    "res": "UnknownsAtlas.Maps.train.train_props_1.png",
-   "size": 318278,
-   "sha256": "b32824ce2703eae1f626713b102af5cb067b0bc11104b795370818ab7ecac613"
+   "size": 484986,
+   "sha256": "c2402eae636d811b185aa9aa08f21d3154727ab759e6ce71b25008d2271b5bab"
   },
   {
    "name": "train_scroll_0.png",
    "res": "UnknownsAtlas.Maps.train.train_scroll_0.png",
-   "size": 1522791,
-   "sha256": "4d2b11a20e6e2a905fbe58267285e2160d81b72f61500b3a6bdc14ede68aeff5"
+   "size": 3110230,
+   "sha256": "aef5a75369980d8911522f453def79546028a9d9b5b4d536774bc5fc7e2e2091"
   },
   {
    "name": "train_scroll_far_0.png",
    "res": "UnknownsAtlas.Maps.train.train_scroll_far_0.png",
-   "size": 222628,
-   "sha256": "465a6769b0e41f9c478199a7c4ad8f5fcc2d2fdeb6eb36a46fc37fee0d8da4cd"
+   "size": 456240,
+   "sha256": "8b8f0ed4d9ef4f166a385c3a61768f5211fdd2191fe9aed8b3247e1a16ee2581"
   },
   {
    "name": "wald_consoles_0.atx",
