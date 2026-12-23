@@ -1,5 +1,5 @@
 {
- "tag": "v23",
+ "tag": "v24",
  "files": [
   {
    "name": "amberhive_consoles_0.atx",
@@ -162,6 +162,66 @@
    "res": "UnknownsAtlas.Maps.amberhive.amberhive_props_0.atx",
    "size": 647229,
    "sha256": "cfc5ce9d6f55d9b130df2a9072e0c4fd8d5fbb3f080f4b37e6d9238b25d5debe"
+  },
+  {
+   "name": "amberhive_snd_bellows.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_bellows.ogg",
+   "size": 117139,
+   "sha256": "eb12fafd3dfe35eb3de929191fb1b06e13a1a06c74fb837be6aa93602a800059"
+  },
+  {
+   "name": "amberhive_snd_bridge_turn.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_bridge_turn.ogg",
+   "size": 124502,
+   "sha256": "e196a6c289afa514b0404e8c74cdccf6fd28074ce8bc1e87f78502118d9b479b"
+  },
+  {
+   "name": "amberhive_snd_brood_buzz.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_brood_buzz.ogg",
+   "size": 89860,
+   "sha256": "7331f5a7f98b57d2a979594efafdcc7464174b74a3b59517e5c8f155b303be78"
+  },
+  {
+   "name": "amberhive_snd_hive_buzz.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_hive_buzz.ogg",
+   "size": 107795,
+   "sha256": "361c036c6d2763f9bd46b22596c55e74d262d1bc4411c80e7ed10abfc46311b7"
+  },
+  {
+   "name": "amberhive_snd_honey_flood.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_honey_flood.ogg",
+   "size": 100771,
+   "sha256": "148cad77613c9a0e0e29cc7edcc63e3615e5a6f2436712cf7f2c361caafe8552"
+  },
+  {
+   "name": "amberhive_snd_honey_well.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_honey_well.ogg",
+   "size": 92045,
+   "sha256": "6f4f71bfa1127ef27f0ce42923a8d4baf214b9f4b4adb863bc2583aba430c488"
+  },
+  {
+   "name": "amberhive_snd_mead_chimes.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_mead_chimes.ogg",
+   "size": 168669,
+   "sha256": "cdbdeca3fe94cf2f702c37a5e91f0831bde85a71c15954807c00ea531a30afd3"
+  },
+  {
+   "name": "amberhive_snd_nectar_chute.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_nectar_chute.ogg",
+   "size": 106172,
+   "sha256": "1fb546d6c75f4ab09deb7ed4b41cc9f22416334c4149036291ab63be6d722b54"
+  },
+  {
+   "name": "amberhive_snd_nectar_press.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_nectar_press.ogg",
+   "size": 123308,
+   "sha256": "12e6c38dc526f1dbf573d92c7cd595c495fffd6b5adf077e01d3eac17acdd6e6"
+  },
+  {
+   "name": "amberhive_snd_wax_foundry.ogg",
+   "res": "UnknownsAtlas.Resources.amberhive_snd_wax_foundry.ogg",
+   "size": 116993,
+   "sha256": "b26bfcb18c9a996bbaf46eb1662e0e247da6cc0e6d145705898ab1deea45ff9c"
   },
   {
    "name": "fx_vc_heat.png",
@@ -438,6 +498,222 @@
    "res": "UnknownsAtlas.Resources.park_props_3.atx",
    "size": 50271,
    "sha256": "7afbe90247c9e72a776bc44b9516f6a6b5f26d487aa3928be96dc81ede59432c"
+  },
+  {
+   "name": "sfx_boom.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_boom.ogg",
+   "size": 31690,
+   "sha256": "1320657de0e8e920bb0d13e4d3eee57ce55fb57d20b730285652dc28478d6b81"
+  },
+  {
+   "name": "sfx_chime.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_chime.ogg",
+   "size": 25315,
+   "sha256": "4f2e5e1ac1aa6f86c5f83100f039f6f071500f5a54aac79de02052256f6512b9"
+  },
+  {
+   "name": "sfx_clack.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_clack.ogg",
+   "size": 6129,
+   "sha256": "4c5e480ea8bb84109dd122ec1a857382bddc33902216ac746b3a97bcee6b94a1"
+  },
+  {
+   "name": "sfx_click.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_click.ogg",
+   "size": 6952,
+   "sha256": "6dcc4426500bf7f5ae3965d2342b0c1628493b7a9976b4f35aaa9dc701e6c12d"
+  },
+  {
+   "name": "sfx_clock.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_clock.ogg",
+   "size": 37376,
+   "sha256": "c1675653a86249c03d2a59bfd30b7d89862b7cc70dcf2497036757cc016362b6"
+  },
+  {
+   "name": "sfx_creak.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_creak.ogg",
+   "size": 23448,
+   "sha256": "3804d84b98771de55965ecc42961e21938ad49f6ed6611a9fae893c9b5b9d398"
+  },
+  {
+   "name": "sfx_ding.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_ding.ogg",
+   "size": 29933,
+   "sha256": "1d2ea7d6b8b5e0804099cade69428d5d35f8aa5aa10ab121f241addcb6754e90"
+  },
+  {
+   "name": "sfx_fire.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_fire.ogg",
+   "size": 84463,
+   "sha256": "081c1327d82ac176ad0ddbe7da839221e821c917e0a3ee19f04a21012b5e0725"
+  },
+  {
+   "name": "sfx_grind.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_grind.ogg",
+   "size": 13270,
+   "sha256": "a004bf51021bee3978fe069a13482642a4855ab1c3513bfe1bb343ffd1ea107d"
+  },
+  {
+   "name": "sfx_growl.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_growl.ogg",
+   "size": 18752,
+   "sha256": "674ac9408050e8fe3053d11dea0356d79488cef8df480e4b7ab9ea09430cfaec"
+  },
+  {
+   "name": "sfx_museum_bed.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_museum_bed.ogg",
+   "size": 95939,
+   "sha256": "03066250bc0e0dddcf437c8abf7d26b09a758dc0bd4c8cf91eee536926138d15"
+  },
+  {
+   "name": "sfx_musicbox.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_musicbox.ogg",
+   "size": 22096,
+   "sha256": "179ab1457792684e9b2abe1f298ffffbfd1e3320087022c87cd73d230c854085"
+  },
+  {
+   "name": "sfx_organ.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_organ.ogg",
+   "size": 101691,
+   "sha256": "ee3b919f1a0ca8d83d4cb433151671a1e5770f0f622e88499fac73aae228f140"
+  },
+  {
+   "name": "sfx_owl.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_owl.ogg",
+   "size": 27179,
+   "sha256": "850776c94d5f12acf20321969d11128b66124a7927fbea3f5aca4d7a9977b442"
+  },
+  {
+   "name": "sfx_park_bed.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_park_bed.ogg",
+   "size": 120978,
+   "sha256": "f109e5f7b88cf9b12e42de8a02bec4518eb54bb66a9f0bc08bdf75cbced5c54a"
+  },
+  {
+   "name": "sfx_pop.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_pop.ogg",
+   "size": 5600,
+   "sha256": "4cabe0e76b86ab7f788a8551272f68a778e9733676a0e4de64e717a8380da34f"
+  },
+  {
+   "name": "sfx_rain.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_rain.ogg",
+   "size": 73348,
+   "sha256": "0cb3dce98cef13a3ae3a109bedc8bc461c4e8f97fe4759b91437a081406c6e4b"
+  },
+  {
+   "name": "sfx_roar.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_roar.ogg",
+   "size": 42866,
+   "sha256": "b191ca1b9f2eeb053d0c2c871bccc5690b3e4f1638f44b41905d87261bd1d842"
+  },
+  {
+   "name": "sfx_rush.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_rush.ogg",
+   "size": 49438,
+   "sha256": "b929bdb73001216c407f33a4c355c533439073ed72ff728d0613fc48d32098c1"
+  },
+  {
+   "name": "sfx_sizzle.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_sizzle.ogg",
+   "size": 28350,
+   "sha256": "2dd05c9c2cd77a0e5b569a438310a395f0d457e5c243bf023772adde1043dd44"
+  },
+  {
+   "name": "sfx_slam.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_slam.ogg",
+   "size": 13366,
+   "sha256": "249796673717e3a12432578fb7203c6ab68844edc956fba63d6de1557edecd33"
+  },
+  {
+   "name": "sfx_splash.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_splash.ogg",
+   "size": 20166,
+   "sha256": "775f675ebff6dc037f836a763b9b2c394b74cdf3e6930d6b25a2026d62ce1055"
+  },
+  {
+   "name": "sfx_step.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_step.ogg",
+   "size": 6566,
+   "sha256": "00de2be5efc16859c8e5bf9df80f4dc071501c2e9d4ba1340a20312f763060a9"
+  },
+  {
+   "name": "sfx_task_click.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_click.ogg",
+   "size": 5425,
+   "sha256": "0b3a3d154dc2356cf9b4ee0d96d286ce73c54bee2d5b1c3d99a87f5fd052fc8d"
+  },
+  {
+   "name": "sfx_task_crowbell.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_crowbell.ogg",
+   "size": 17388,
+   "sha256": "537a12780de396d0a678ccfae0c8370f8e8328dfa5dc18c63886a2fb61d156e8"
+  },
+  {
+   "name": "sfx_task_ok.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_ok.ogg",
+   "size": 13980,
+   "sha256": "7e077ebf5feb746303cea57e1a64b0c6f7beab17bfc3b92a469c5f30f5a5f22e"
+  },
+  {
+   "name": "sfx_task_pop.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_pop.ogg",
+   "size": 5693,
+   "sha256": "2d59b969fcbe75b260f307c975c125402d93f4c3b66379cc73d7a456623da85d"
+  },
+  {
+   "name": "sfx_task_spark.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_spark.ogg",
+   "size": 8126,
+   "sha256": "4e6bcb96ab6da5cb250d5cd756a0b6b23130702906a2b19f8c4fd2aa0aaae7d5"
+  },
+  {
+   "name": "sfx_task_stamp.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_stamp.ogg",
+   "size": 6980,
+   "sha256": "78797f6ec21a26e57b52c8b43eb25746565eb51607e346d2a17fdf28bd4c85b3"
+  },
+  {
+   "name": "sfx_task_thud.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_task_thud.ogg",
+   "size": 6954,
+   "sha256": "64905c396222522690bf9308c33d9659715ce4d56a20eff8d7f3057d76f7a925"
+  },
+  {
+   "name": "sfx_thud.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_thud.ogg",
+   "size": 11554,
+   "sha256": "6bcbab8db605187b88bb9bf015d055316224df03ffc631ef06688039ad353ba5"
+  },
+  {
+   "name": "sfx_thunder.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_thunder.ogg",
+   "size": 58547,
+   "sha256": "27a7d076f449f10684037fcdf71c04c7f39525eb5089066374af88acd3d62f92"
+  },
+  {
+   "name": "sfx_twig.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_twig.ogg",
+   "size": 11041,
+   "sha256": "54a1268ce0bd2267859ce9e725cd84e3cb391b44e14756ee2e86dd4b9b3b54ed"
+  },
+  {
+   "name": "sfx_wald_bed.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_wald_bed.ogg",
+   "size": 172602,
+   "sha256": "3732fab8e0b91b972c2a81b3db48385ef23cf5c5dc5ec937b84a23fb6d5b48cd"
+  },
+  {
+   "name": "sfx_whoosh.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_whoosh.ogg",
+   "size": 14562,
+   "sha256": "b46534c5f0087d0be1b1bb376b1830539af0d32f3737a7e579e9e85fb0f686da"
+  },
+  {
+   "name": "sfx_zap.ogg",
+   "res": "UnknownsAtlas.Resources.sfx_zap.ogg",
+   "size": 8267,
+   "sha256": "0148e5f96ec46a1dbb4f4d8a3fb6af9e5d66bf72eeb66dfaa142448cbe79d02c"
   },
   {
    "name": "task_audioguide.png",
