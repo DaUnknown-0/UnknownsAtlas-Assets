@@ -10,8 +10,9 @@ again whenever a file in that folder is changed, deleted or replaced. Missing or
 
 - `files/*.atx`: pre-compressed textures (DXT1/DXT5 with mipmaps, raw deflate), made by `tools/pack_textures.py`.
 - `files/task_*.png`, `files/task_eject_*.jpg`: minigame and eject scene pictures.
-- `files/train_*.png`, `files/task_train_*.png`: floor tiles, objects, consoles, background, effects and minigame
-  pictures of the Polaris Express (a map in the file format; its `map.json`, buttons and minimap stay in the DLL).
+- `files/train_*.atx`, `files/train_fx_*.png`, `files/task_train_*.png`: floor tiles, objects, consoles and background
+  (packed textures since `v27`), effects and minigame pictures of the Polaris Express (a map in the file format; its
+  `map.json`, buttons and minimap stay in the DLL).
 - `files/task_vc_*.png`, `files/fx_vc_*.png`: minigame boards and effects of the extra Vanilla sabotages (the map
   buttons `icon_vc_*` stay in the DLL; without the download the minigames draw their simple shapes).
 - Amberhive images are included from `v16`: 24 packed floor tiles, one object atlas, one console atlas,

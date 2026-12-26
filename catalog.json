@@ -1,5 +1,5 @@
 {
- "tag": "v26",
+ "tag": "v27",
  "files": [
   {
    "name": "amberhive_consoles_0.atx",
@@ -4214,70 +4214,70 @@
    "sha256": "2c868e50139ab0ff33093f163bb74eebffb5deea777b21fbd07a8d6d04d3fde7"
   },
   {
-   "name": "train_consoles_0.png",
-   "res": "UnknownsAtlas.Maps.train.train_consoles_0.png",
-   "size": 870312,
-   "sha256": "af939ecfc6c4613d17007cd2238b818742857003405bcb4f57514253672baa66"
+   "name": "train_consoles_0.atx",
+   "res": "UnknownsAtlas.Maps.train.train_consoles_0.atx",
+   "size": 509280,
+   "sha256": "3aaa67e80caf929b17bb13fc4575a31c5ae2cd8bc5b7343c0d005709cb6f4879"
   },
   {
-   "name": "train_consoles_1.png",
-   "res": "UnknownsAtlas.Maps.train.train_consoles_1.png",
-   "size": 112585,
-   "sha256": "e9410dcb83cf0534e15479173c731321901f227dac67ef96550d7438d6c758a7"
+   "name": "train_consoles_1.atx",
+   "res": "UnknownsAtlas.Maps.train.train_consoles_1.atx",
+   "size": 67002,
+   "sha256": "8b68e9148f961746cfbdaeb635bbfea79edf5ec1628855fc47fd5edd757ef915"
   },
   {
-   "name": "train_consoles_2.png",
-   "res": "UnknownsAtlas.Maps.train.train_consoles_2.png",
-   "size": 48623,
-   "sha256": "cfe372517c3120b510fcfe7e5867d86af0aee7014bdae98313b8becc9face65c"
+   "name": "train_consoles_2.atx",
+   "res": "UnknownsAtlas.Maps.train.train_consoles_2.atx",
+   "size": 30513,
+   "sha256": "2948c008760ebd6f25d810b20b4ed5ebf0367ae3bf6dbe723636a26f7c7635de"
   },
   {
-   "name": "train_floor_0.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_0.png",
-   "size": 709335,
-   "sha256": "bcba05ba3c05b8539cec7fd7d02d2965a0165649157ec3ededa2a308e70ed8b7"
+   "name": "train_floor_0.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_0.atx",
+   "size": 602550,
+   "sha256": "11dbeaa72c31422f8b99d2ca034e70857236655fc3ade296fd2df06372b17ced"
   },
   {
-   "name": "train_floor_1.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_1.png",
-   "size": 738419,
-   "sha256": "820a058007e3451041059d5a950a203c8d01f4304fc803fb4fe7d3b6a9cc7a19"
+   "name": "train_floor_1.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_1.atx",
+   "size": 626043,
+   "sha256": "7264698129577fce8d0873c72a18015ab2e98d17fa2cd5f45d87d1808a854483"
   },
   {
-   "name": "train_floor_2.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_2.png",
-   "size": 782885,
-   "sha256": "0263e9b9115d5e8e3825e27c5fa9fc3074eefee115b4bad92b9a9cdfde73a46f"
+   "name": "train_floor_2.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_2.atx",
+   "size": 647226,
+   "sha256": "261c0d9585425d63dc5f16684130fe9d4128ae9087cdb4efcbb9685af2fb3def"
   },
   {
-   "name": "train_floor_3.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_3.png",
-   "size": 764283,
-   "sha256": "0d1f5940ec27d83a30c7611da93ad7540d07607f8c20a36057d1211154408a44"
+   "name": "train_floor_3.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_3.atx",
+   "size": 625825,
+   "sha256": "c0cda2ceaacb4432ed49a85e123093d885b0e7cc7f5ac4122a1b239f177f48c1"
   },
   {
-   "name": "train_floor_4.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_4.png",
-   "size": 426500,
-   "sha256": "6628b93fc33fa822819998cc29128d6831ee20d86b49d23fb50c90892504fcca"
+   "name": "train_floor_4.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_4.atx",
+   "size": 336149,
+   "sha256": "418145c062036eee2649a31c2f34764dec5b136ee77b60838bae41010b489c34"
   },
   {
-   "name": "train_floor_5.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_5.png",
-   "size": 701824,
-   "sha256": "07a5d4b3c950093db841546269a840721b314d34cd543bd41415d7517e2e9d18"
+   "name": "train_floor_5.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_5.atx",
+   "size": 595933,
+   "sha256": "592a2127a7fca3b5c5455a90bd9e7be0bf13a52afc3835f6f352db1f5262ea73"
   },
   {
-   "name": "train_floor_6.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_6.png",
-   "size": 480118,
-   "sha256": "618250097e3f0c5b425a9a3ec33b36b7c6423547ebd9c5fae955b788520b68f3"
+   "name": "train_floor_6.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_6.atx",
+   "size": 385244,
+   "sha256": "f377d3ecf0940051073d350dbe4ba7a6635cb0c4124a71d79855b172c12694ea"
   },
   {
-   "name": "train_floor_7.png",
-   "res": "UnknownsAtlas.Maps.train.train_floor_7.png",
-   "size": 106304,
-   "sha256": "f21a199d0dedbc593b93044787bab145c8667aaafc15369cf8376c7dedf6234b"
+   "name": "train_floor_7.atx",
+   "res": "UnknownsAtlas.Maps.train.train_floor_7.atx",
+   "size": 105420,
+   "sha256": "7333e2ffa6e81afdf3938d79220943e2917a79f9a8092c8caaf51b9b232cd30e"
   },
   {
    "name": "train_fx_fire.png",
@@ -4310,28 +4310,28 @@
    "sha256": "f012d1606c75440e8da3aa23d14c6634917d4d48e9dcc7899fba59060476fd18"
   },
   {
-   "name": "train_props_0.png",
-   "res": "UnknownsAtlas.Maps.train.train_props_0.png",
-   "size": 678016,
-   "sha256": "a2eb7b2678c5ce607da3802404b61b308227f85ed35dd3a78b5701a8c5f312c7"
+   "name": "train_props_0.atx",
+   "res": "UnknownsAtlas.Maps.train.train_props_0.atx",
+   "size": 530193,
+   "sha256": "58b9742ef4bf54ec275251da1811719cbf6475a34092022dce03ded4dabeb056"
   },
   {
-   "name": "train_props_1.png",
-   "res": "UnknownsAtlas.Maps.train.train_props_1.png",
-   "size": 484986,
-   "sha256": "c2402eae636d811b185aa9aa08f21d3154727ab759e6ce71b25008d2271b5bab"
+   "name": "train_props_1.atx",
+   "res": "UnknownsAtlas.Maps.train.train_props_1.atx",
+   "size": 399419,
+   "sha256": "e33495200b7492b8c4718d27c6dc718ab9bf25fc74860570c1a84afcc9e10049"
   },
   {
-   "name": "train_scroll_0.png",
-   "res": "UnknownsAtlas.Maps.train.train_scroll_0.png",
-   "size": 3110230,
-   "sha256": "aef5a75369980d8911522f453def79546028a9d9b5b4d536774bc5fc7e2e2091"
+   "name": "train_scroll_0.atx",
+   "res": "UnknownsAtlas.Maps.train.train_scroll_0.atx",
+   "size": 2947941,
+   "sha256": "3757c55e2f8d1f6ceed8203188687e33a2daae2d5c689fbbfe0aac69b3dabe65"
   },
   {
-   "name": "train_scroll_far_0.png",
-   "res": "UnknownsAtlas.Maps.train.train_scroll_far_0.png",
-   "size": 456240,
-   "sha256": "8b8f0ed4d9ef4f166a385c3a61768f5211fdd2191fe9aed8b3247e1a16ee2581"
+   "name": "train_scroll_far_0.atx",
+   "res": "UnknownsAtlas.Maps.train.train_scroll_far_0.atx",
+   "size": 306362,
+   "sha256": "b1cb001ca2ead4b0521fd713c785c4b367f4a39b408c9f36a4f84ebae00a3e01"
   },
   {
    "name": "wald_consoles_0.atx",
